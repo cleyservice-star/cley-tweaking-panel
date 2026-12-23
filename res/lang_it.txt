@@ -1,0 +1,1499 @@
+@tab.apps	App
+@sub.apps.services	Servizi e preset
+@win.svcpreset.name	Preset dei servizi
+@win.svcpreset.desc	Disattiva i servizi di Windows che non usi. Leggero ferma solo telemetria e diagnostica. Bilanciato ferma anche i servizi vecchi, remoti, di sincronizzazione e di realtà mista. Estremo ferma anche gestione remota, rilevamento della rete, backup, smart card, porte legacy e sincronizzazione per utente, ma mantiene tutto ciò su cui si basa un PC normale (appunti, notifiche, Start, associazione Bluetooth, BitLocker, montaggio ISO, condivisione file, VPN, acquisizione schermo), quindi resta stabile. Predefinito ripristina i tipi di avvio di Windows.
+@win.svcpreset.opt.default	Predefinito di Windows
+@win.svcpreset.opt.light	Leggero
+@win.svcpreset.opt.balanced	Bilanciato
+@win.svcpreset.opt.extreme	Estremo
+@win.sysmain.name	Servizio SysMain disattivato
+@win.sysmain.desc	Ferma il servizio SysMain (Superfetch) che precarica le app in memoria. Da usare con Memoria > Prefetch e SysMain.
+@win.searchsvc.name	Servizio di indicizzazione della ricerca disattivato
+@win.searchsvc.desc	Ferma l'indicizzatore di Windows Search. La ricerca funziona ancora ma è più lenta, perché non c'è niente di indicizzato.
+@win.camerasvc.name	Servizio fotocamera disattivato
+@win.camerasvc.desc	Disattiva il frame server della fotocamera di Windows. Le webcam smettono di funzionare in tutte le app finché non lo riattivi.
+@win.diagtrack.name	Servizio di telemetria disattivato
+@win.diagtrack.desc	Ferma il servizio Esperienze utente connesse e telemetria e il servizio push WAP che lo alimenta.
+@win.rdp.name	Desktop remoto disattivato
+@win.rdp.desc	Disattiva Desktop remoto, i suoi driver di reindirizzamento e Gestione remota di Windows, così nessuno può collegarsi a questo PC da remoto.
+@win.hyperv.name	Hyper-V disattivato
+@win.hyperv.desc	Disattiva l'hypervisor e i servizi guest e host di Hyper-V. WSL2, Sandbox di Windows, app Android e macchine virtuali smettono di funzionare finché non lo riattivi.
+@win.phone.name	Servizi di telefonia disattivati
+@win.phone.desc	Disattiva il servizio telefono e il fuso orario automatico dalle reti mobili. Solo per PC senza SIM.
+@win.bits.name	Servizio di trasferimento in background disattivato
+@win.bits.desc	Disattiva BITS. I download di Windows Update e dello Store si fermano, quindi usalo solo insieme a Windows Update disattivato.
+@sub.apps.startup	App all'avvio
+@apps.startupoff.name	App all'avvio disattivate
+@apps.startupoff.desc	Disattiva tutte le app che partono con Windows (lo stesso interruttore della pagina App di avvio di Gestione attività), così parte solo quello che apri tu. Sicurezza di Windows, audio e touchpad restano. Riattivandolo, ogni app torna allo stato precedente.
+@apps.discordboot.name	Discord all'avvio disattivato
+@apps.discordboot.desc	Impedisce a Discord di partire con Windows. Aprilo tu quando ti serve.
+@sub.apps.remove	Rimuovi app
+@apps.debloat.name	App preinstallate
+@apps.debloat.desc	Scegli i gruppi di app preinstallate da disinstallare per tutti gli utenti. Le app rimosse vengono anche deprovisionate, così i nuovi account e gli aggiornamenti delle funzionalità non le riportano. Puoi reinstallarle tutte dallo Store.
+@apps.debloat.opt.msextras	Extra di Microsoft
+@apps.debloat.opt.office	Office, Outlook e Posta
+@apps.debloat.opt.phone	Collegamento al telefono e Cross Device
+@apps.debloat.opt.widgets	Piattaforma dei widget
+@apps.debloat.opt.thirdparty	Giochi, streaming e social
+@apps.debloat.opt.oem	App del produttore del PC
+@apps.debloat.opt.system	Extra di sistema nascosti
+@apps.debloat.opt.copilot	Copilot e app di IA
+@apps.debloat.opt.teams	Teams
+@apps.debloat.opt.paint	Paint
+@apps.debloat.opt.photos	Foto
+@apps.debloat.opt.camera	Fotocamera
+@apps.debloat.opt.alarms	Orologio
+@apps.debloat.opt.maps	Mappe
+@apps.debloat.opt.calc	Calcolatrice
+@apps.debloat.opt.notepad	Blocco note
+@apps.debloat.opt.snip	Strumento di cattura
+@apps.debloat.opt.terminal	Terminale
+@apps.debloat.opt.wsl	Sottosistema Windows per Linux
+@apps.debloat.opt.wallet	Servizio Portafoglio
+@apps.store.name	Rimuovi Microsoft Store
+@apps.store.desc	Rimuove Microsoft Store, gli acquisti dello Store e l'app Backup di Windows, blocca lo Store tramite criteri e ferma i suoi servizi di installazione e licenze. Le app dello Store che hai già funzionano finché non serve un aggiornamento. Disattivandolo lo Store viene sbloccato, ma devi reinstallarlo con winget o wsreset.
+@apps.stepsrec.name	Rimuovi Registrazione azioni utente
+@apps.stepsrec.desc	Rimuove la vecchia funzionalità Registrazione azioni utente (psr.exe), che Windows sta comunque eliminando.
+@apps.a11ytools.name	Strumenti di accessibilità disattivati
+@apps.a11ytools.desc	Disattiva Assistente vocale, Lente di ingrandimento, Tastiera su schermo, Accesso vocale e Sottotitoli in tempo reale rinominando i loro programmi. Solo per PC dove nessuno ne ha bisogno; disattivandolo vengono ripristinati.
+@sub.apps.onedrive	OneDrive
+@apps.onedrive.name	Rimuovi OneDrive
+@apps.onedrive.desc	Prima sposta Desktop, Documenti, Immagini, Musica e Video fuori da OneDrive e di nuovo nel tuo profilo, poi disinstalla OneDrive, rimuove le sue attività, le radici di sincronizzazione, la voce in Esplora file e gli elementi all'avvio, e lo blocca tramite criteri. I file che sono solo nel cloud non vengono scaricati, quindi assicurati prima che siano sincronizzati.
+@sub.apps.xbox	Xbox e Game Bar
+@apps.xbox.name	Rimuovi le app Xbox
+@apps.xbox.desc	Rimuove l'app Xbox, Game Pass, Xbox Live, il provider di identità e i Gaming Services, disattiva i servizi Xbox e ferma i popup "serve un'app per ms-gamebar". I giochi dell'app Xbox o di Game Pass smettono di funzionare; Steam e gli altri launcher non vengono toccati.
+@apps.gamebar.name	Rimuovi la Game Bar
+@apps.gamebar.desc	Rimuove l'overlay della Game Bar e ne blocca l'avvio. Win+G, la chat di gruppo Xbox nell'overlay e i widget delle prestazioni della Game Bar smettono di funzionare.
+@sub.apps.cleaners	Pulizia delle app
+@apps.steamcache.name	Cache web di Steam
+@apps.steamcache.desc	Chiude Steam e svuota le sue cache web e HTML, il che sistema uno Store di Steam lento o vuoto.
+@sub.apps.install	Installa
+@apps.runtimes.name	Runtime Visual C++ e DirectX
+@apps.runtimes.desc	Installa tutti i redistribuibili Visual C++ dal 2005 all'ultimo, il runtime DirectX e il runtime desktop di .NET 8, che servono a giochi e strumenti più vecchi. Arrivano da Microsoft tramite winget, il gestore di pacchetti di Windows.
+@apps.openshell.name	Menu Start Open-Shell
+@apps.openshell.desc	Installa Open-Shell tramite winget e lo configura con un menu Start classico, pulito e scuro, senza ricerca web, senza tracciamento dei programmi recenti e senza controllo degli aggiornamenti.
+@apps.browser.name	Installa un browser
+@apps.browser.desc	Installa l'ultima versione tramite winget e imposta i criteri sulla privacy: niente telemetria, niente contenuti sponsorizzati, uBlock Origin proposto al primo avvio.
+@apps.browser.opt.firefox	Firefox
+@apps.browser.opt.brave	Brave
+@apps.browser.opt.chrome	Chrome
+@sub.apps.store	App dello Store
+@apps.inboxinstall.name	Installazione automatica delle app di sistema disattivata
+@apps.inboxinstall.desc	Impedisce a Windows Update di installare da solo il nuovo Outlook, Dev Home e Collegamento al telefono (Cross Device) dopo l'installazione o gli aggiornamenti.
+@apps.archive.name	Archiviazione automatica delle app disattivata
+@apps.archive.desc	Impedisce a Windows di archiviare le app dello Store che non apri da un po', cosa che rimuove i loro file finché non le riavvii.
+@sub.apps.ai	Copilot e IA
+@apps.copilot.name	Copilot disattivato
+@apps.copilot.desc	Disattiva Windows Copilot tramite criteri.
+@apps.recall.name	Recall e azioni IA disattivati
+@apps.recall.desc	Rimuove la funzionalità Recall e disattiva le istantanee, Click to Do, l'agente delle Impostazioni, la pagina IA nelle Impostazioni, l'accesso delle app ai modelli di IA di sistema e gli strumenti di IA in Paint, Foto e Blocco note.
+@sub.apps.teams	Teams e chat
+@apps.chatinstall.name	Installazione automatica di Teams disattivata
+@apps.chatinstall.desc	Impedisce a Windows di installare da solo l'app Teams (Chat) per uso personale.
+@apps.teamsoffice.name	Rimuovi Teams per Office
+@apps.teamsoffice.desc	Disinstalla Teams Machine-Wide Installer e il componente aggiuntivo per le riunioni, rimuove le loro attività di aggiornamento, impedisce a Office di reinstallare Teams e disattiva il componente aggiuntivo di Teams in Outlook.
+@sub.apps.maps	Mappe
+@apps.maps.name	Aggiornamento automatico delle mappe offline disattivato
+@apps.maps.desc	Impedisce a Windows di scaricare in background gli aggiornamenti delle mappe offline.
+@sub.apps.edge	Microsoft Edge
+@apps.edgeupd.name	Installazione automatica di Edge disattivata
+@apps.edgeupd.desc	Impedisce a Edge Update di installare o aggiornare Edge da solo e di creare collegamenti sul desktop.
+@apps.edgeremove.name	Rimuovi Microsoft Edge
+@apps.edgeremove.desc	Disinstalla Edge ed Edge Update, rimuove i loro servizi, attività, collegamenti, gestori di protocollo e voci all'avvio, e blocca le reinstallazioni. Il runtime WebView2 che serve ad altre app resta. Anche la cartella del tuo profilo di Edge resta. Installa prima un altro browser.
+@apps.edgedebloat.name	Pulizia di Edge
+@apps.edgedebloat.desc	Se tieni Edge: niente avvio rapido, barra laterale, assistente agli acquisti, Rewards, Scopri, suggerimenti di ricerca, widget web, tour iniziale o richieste di diventare il browser predefinito, e niente invio di dati di sincronizzazione o personalizzazione.
+@apps.edgeai.name	Copilot e barra laterale di Edge disattivati
+@apps.edgeai.desc	Disattiva la barra laterale di Copilot, la condivisione del contesto della pagina con Copilot, la ricerca nella cronologia con l'IA, la scrittura in linea e il modello di IA locale in Microsoft Edge.
+@sub.apps.chrome	Google Chrome
+@apps.chromeclean.name	Pulizia di Chrome
+@apps.chromeclean.desc	Se usi Google Chrome: niente report di utilizzo o arresti anomali, niente argomenti pubblicitari o misurazione degli annunci di Privacy Sandbox, niente schede promozionali, niente esecuzione in background dopo la chiusura, Risparmio memoria attivo e nessun download del modello di IA sul dispositivo. Finché è attivo, Chrome mostra "Gestito dalla tua organizzazione".
+@tab.cpu	CPU
+@sub.cpu.power	Piano energetico e boost
+@cpu.plan.name	Piano energetico
+@cpu.plan.desc	Crea il piano ottimizzato di Cley Tweaking Utility partendo da Prestazioni eccellenti e lo attiva: niente core parking, niente riduzione in idle, boost aggressivo, niente risparmio energetico per PCIe, USB, dischi e Wi-Fi e niente timer di sospensione. Il profilo portatile mantiene il risparmio di batteria quando è scollegato. Bilanciato torna al piano standard di Windows.
+@cpu.plan.opt.desktop	Desktop
+@cpu.plan.opt.laptop	Portatile
+@cpu.plan.opt.balanced	Bilanciato di Windows
+@cpu.park.name	Core parking disattivato
+@cpu.park.desc	Tiene attivi tutti i core (minimo 100%), così il lavoro non aspetta mai che un core addormentato si risvegli.
+@cpu.boost.name	Boost aggressivo
+@cpu.boost.desc	Imposta la modalità boost del processore su Aggressiva, così la CPU passa subito alle frequenze massime quando è collegata alla corrente.
+@cpu.idle.name	Stati di inattività CPU disattivati
+@cpu.idle.desc	Disattiva gli stati di inattività del processore (C-state) per la latenza di risveglio più bassa. La CPU scalda e consuma sempre, quindi usalo solo per benchmark o sessioni competitive.
+@cpu.throttle.name	Power throttling disattivato
+@cpu.throttle.desc	Impedisce a Windows di mettere i processi in background nella corsia a basso consumo EcoQoS, così niente di quello che usi viene rallentato.
+@sub.cpu.sched	Scheduler
+@cpu.hetero.name	Scheduling dei core ibridi
+@cpu.hetero.desc	Sulle CPU Intel con P-core ed E-core manda prima ai core veloci i thread importanti e brevi. Nessun effetto sulle altre CPU.
+@cpu.quota.name	Quote CPU e coalescenza dei trigger disattivate
+@cpu.quota.desc	Disattiva i limiti di velocità CPU per processo, lo spegnimento dei processori congelati e il ritardo che Windows aggiunge prima di avviare i servizi a trigger.
+@cpu.fgprio.name	Priorità in primo piano
+@cpu.fgprio.desc	Come la finestra che stai usando divide il tempo CPU con le app in background (Win32PrioritySeparation). Gli intervalli brevi reagiscono più in fretta, il boost dà al gioco più tempo delle app in background. Scegli quello che risulta più fluido nei tuoi giochi.
+@cpu.fgprio.opt.default	Predefinito di Windows
+@cpu.fgprio.opt.38	Brevi, variabili, con boost (38)
+@cpu.fgprio.opt.42	Brevi, fissi, con boost (42)
+@cpu.fgprio.opt.26	Lunghi, fissi, con boost (26)
+@cpu.bgprio.name	Priorità dei processi in background
+@cpu.bgprio.desc	Esegue il servizio licenze, Collegamento al telefono e Gaming Services a priorità minima, e Ricerca e l'host di input testuale sotto il normale, così non competono mai con le tue app.
+@cpu.instr.name	Strumentazione di debug disattivata
+@cpu.instr.desc	Disattiva il logging dell'heap del desktop, le stack trace GDI e USER, il tracing degli stack di chiamata di Media Foundation, il tracing di debug di LSA e dei criteri e altri agganci diagnostici che costano tempo CPU.
+@cpu.powertel.name	Contabilità energetica e telemetria disattivate
+@cpu.powertel.desc	Disattiva la stima dei consumi, la contabilità dell'utilizzo, il processore degli eventi energetici, la telemetria termica e di Sleep Study e la coalescenza di I/O e timer per il risparmio energetico.
+@cpu.tsx.name	Intel TSX
+@cpu.tsx.desc	Consente le Intel Transactional Synchronization Extensions sulle CPU che le hanno ancora. Non fa nulla dove il chip ha eliminato TSX.
+@cpu.svcmit.name	Criterio di mitigazione svchost disattivato
+@cpu.svcmit.desc	Rimuove le restrizioni aggiuntive su firma del codice e codice dinamico che Windows applica a ogni host dei servizi. Risparmia CPU all'avvio dei servizi.
+@sub.cpu.timers	Timer e tick
+@cpu.tick.name	Tick del kernel costante
+@cpu.tick.desc	Disattiva il tick dinamico e il tick sintetico della piattaforma e rimuove l'eventuale clock HPET forzato, così gli interrupt del timer restano regolari. Richiede un riavvio.
+@cpu.coalesce.name	Coalescenza dei timer disattivata
+@cpu.coalesce.desc	Impedisce al kernel di raggruppare i timer per risparmiare energia, così i timer scattano puntuali.
+@cpu.timerres.name	Risoluzione del timer
+@cpu.timerres.desc	Mantiene il timer di sistema a una risoluzione fissa per un frame pacing e un input più fluidi. Cley Tweaking Utility si registra come una piccola attività nascosta all'accesso che tiene solo il timer (nessuna finestra, quasi niente memoria). La CPU può comunque andare in idle. A batteria rilascia il timer per risparmiare energia e lo riprende quando colleghi l'alimentazione.
+@cpu.timerres.opt.off	Predefinito di Windows
+@cpu.timerres.opt.10000	1,0 ms
+@cpu.timerres.opt.5000	0,5 ms
+@cpu.timerres.opt.5040	0,504 ms
+@cpu.x2apic.name	Modalità interrupt x2APIC
+@cpu.x2apic.desc	Dice al boot loader di usare il controller x2APIC quando l'hardware lo ha, che gestisce gli interrupt con meno overhead.
+@sub.cpu.mitig	Mitigazioni di sicurezza
+@cpu.spectre.name	Mitigazioni Spectre e Meltdown disattivate
+@cpu.spectre.desc	Disattiva le correzioni per l'esecuzione speculativa. Il guadagno è maggiore sulle CPU Intel più vecchie. Indebolisce la protezione contro codice malevolo in esecuzione sul PC.
+@cpu.vbs.name	Sicurezza basata sulla virtualizzazione disattivata
+@cpu.vbs.desc	Disattiva VBS, l'integrità della memoria (HVCI), System Guard, gli shadow stack del kernel, Credential Guard e l'hypervisor. Libera qualche punto percentuale di CPU. Lascialo attivo se usi Hyper-V, WSL2 o le app Android.
+@cpu.procmit.name	Protezione dagli exploit disattivata
+@cpu.procmit.desc	Disattiva la protezione dagli exploit a livello di sistema (SEHOP, ASLR, audit CFG e altri) e imposta DEP su opt-in. Vanguard (Valorant) mantiene CFG, di cui ha bisogno.
+@cpu.dep.name	Prevenzione esecuzione dati
+@cpu.dep.desc	Scegli quanto ampiamente DEP blocca l'esecuzione di codice nella memoria dati. Opt-in protegge Windows stesso ed è quello che usa la maggior parte dei tweak per il gaming; Sempre attiva è la più sicura; Sempre disattivata può sistemare giochi molto vecchi ma non è sicura, e alcuni anti-cheat si rifiutano di partire.
+@cpu.dep.opt.optin	Opt-in
+@cpu.dep.opt.on	Sempre attiva
+@cpu.dep.opt.off	Sempre disattivata
+@cpu.downfall.name	Mitigazione Downfall (GDS) disattivata
+@cpu.downfall.desc	Disattiva la correzione microcode per Gather Data Sampling sulle CPU Intel di 6a-11a generazione interessate, che può costare fino al 50% nei carichi pesanti in AVX.
+@sub.cpu.limits	Limiti del processore
+@cpu.eppac.name	Velocità o risparmio, con alimentatore
+@cpu.eppac.desc	Quanto il processore tende a risparmiare energia quando è collegato alla corrente. 0% punta sempre alla velocità, 100% sempre al risparmio. Vale solo per la combinazione di risparmio energia che usi ora.
+@cpu.eppdc.name	Velocità o risparmio, a batteria
+@cpu.eppdc.desc	Lo stesso equilibrio quando usi la batteria. Valori alti la fanno durare di più, valori bassi tengono il portatile più scattante.
+@cpu.maxac.name	Velocità massima, con alimentatore
+@cpu.maxac.desc	Il livello di prestazioni più alto che il processore può raggiungere con la corrente collegata. Scendere un po' sotto il 100% riduce calore e rumore delle ventole e costa un po' di velocità.
+@cpu.maxdc.name	Velocità massima, a batteria
+@cpu.maxdc.desc	Il livello di prestazioni più alto che il processore può raggiungere a batteria. Un limite più basso tiene il portatile più fresco e lo fa durare di più.
+@cpu.minac.name	Velocità minima, con alimentatore
+@cpu.minac.desc	Il livello di prestazioni sotto cui il processore non scende mai con la corrente collegata. Valori alti lo tengono sempre pronto e consumano di più a riposo.
+@tab.game	Gaming
+@sub.game.sched	Scheduling dei giochi
+@game.mmcss.name	Priorità di giochi e audio
+@game.mmcss.desc	Ottimizza lo scheduler multimediale: riserva solo il 10% della CPU al lavoro in background, disattiva la sua modalità pigra e dà alle attività Giochi e Audio priorità alta per CPU, GPU e disco.
+@game.anticheat.name	Compatibilità anti-cheat
+@game.anticheat.desc	Dà a Vanguard (Valorant) e osu! le impostazioni di protezione dagli exploit che si aspettano, così continuano a funzionare quando la protezione dagli exploit di sistema è disattivata.
+@game.mode.name	Modalità gioco
+@game.mode.desc	Mantiene attiva la Modalità gioco, così Windows mette in pausa aggiornamenti e lavoro in background e dà la priorità al gioco mentre giochi.
+@game.fso.name	Ottimizzazioni schermo intero disattivate
+@game.fso.desc	Disattiva le ottimizzazioni a schermo intero, così i giochi che chiedono lo schermo intero esclusivo lo ottengono davvero.
+@game.flip.name	Ottimizzazioni per i giochi in finestra
+@game.flip.desc	Passa i giochi DirectX 10/11 in finestra e senza bordi al modello di presentazione flip, per una latenza più bassa e un VRR funzionante, e disattiva l'ottimizzazione VRR separata.
+@game.apppref.name	GPU e priorità dei giochi
+@game.apppref.desc	Mette i giochi installati (Steam, Epic, Riot, Battle.net, Ubisoft, Roblox, osu! e qualsiasi gioco Unreal Engine) sulla GPU ad alte prestazioni con priorità CPU alta, e Discord, Spotify e i launcher sulla GPU a risparmio energetico, con i launcher a priorità sotto il normale. Sui portatili tiene i giochi sulla GPU dedicata. Vengono toccati solo i giochi installati.
+@sub.game.capture	Game Bar e registrazione
+@game.dvr.name	Game DVR e registrazione in background disattivati
+@game.dvr.desc	Disattiva la registrazione in background di Game DVR, la cattura di audio, cursore e microfono e il presence writer della Game Bar che gira mentre giochi.
+@game.gamebar.name	Popup della Game Bar disattivati
+@game.gamebar.desc	Ferma i suggerimenti e il pannello di avvio della Game Bar e impedisce al tasto Xbox del controller di aprirla. Win+G funziona ancora.
+@sub.game.input	Latenza di input
+@game.mouse.name	Accelerazione del mouse disattivata
+@game.mouse.desc	Disattiva "Precisione puntatore avanzata" e appiattisce la curva di accelerazione, così il cursore si muove esattamente quanto la tua mano.
+@game.mousefeel.name	Reattività del puntatore
+@game.mousefeel.desc	Mostra i suggerimenti al passaggio dopo 100 ms, mantiene comoda la velocità del doppio clic e disattiva la scia del puntatore e lo spostamento sul pulsante predefinito.
+@game.rawthrottle.name	Limite dell'input raw in background
+@game.rawthrottle.desc	Limita l'input raw del mouse alle app in background (overlay, launcher) a ogni 20 ms, così il gioco in primo piano riceve l'input per primo.
+@game.devoff.name	Dispositivi di sistema poco usati disattivati
+@game.devoff.desc	Disattiva i dispositivi che non si usano quasi mai ma generano comunque interrupt: l'altoparlante di sistema, COM1, il vecchio sintetizzatore GS wavetable, l'emulazione controller AMD e crash defender, il monitoraggio piattaforma Intel e i controller PCI per RAM e acquisizione dati.
+@game.rit.name	Coalescenza dei timer dell'input raw disattivata
+@game.rit.desc	Impedisce al thread dell'input raw di raggruppare il lavoro dei timer di mouse e tastiera per risparmiare energia.
+@game.usbpower.name	Risparmio energetico USB e PCI disattivato
+@game.usbpower.desc	Tiene svegli controller, hub e dispositivi USB: niente sospensione selettiva, gestione energetica del collegamento o D3cold. Mouse, tastiere e cuffie non si addormentano mai.
+@game.bgcpu.name	CPU riservata al lavoro in background
+@game.bgcpu.desc	La parte di processore che Windows tiene per il lavoro in background mentre un gioco o un'app multimediale usa lo scheduler multimediale. Windows arrotonda alle decine.
+@tab.gpu	GPU
+@sub.gpu.sched	Scheduling e schermo
+@gpu.mpo.name	Multi-plane overlay disattivato
+@gpu.mpo.desc	Disattiva MPO, che risolve sfarfallii, schermate nere e scatti su molte configurazioni NVIDIA e AMD, soprattutto con frequenze di aggiornamento diverse.
+@gpu.hags.name	Programmazione GPU con accelerazione hardware
+@gpu.hags.desc	Lascia che la GPU gestisca da sola memoria e scheduling. Serve per la frame generation DLSS; con alcuni driver vecchi causa scatti, quindi disattivarla può aiutare.
+@gpu.hags.opt.on	Attiva
+@gpu.hags.opt.off	Disattivata
+@gpu.hags.opt.default	Predefinito del driver
+@gpu.nvcp.name	Ripara il Pannello di controllo NVIDIA
+@gpu.nvcp.desc	Rimette in automatico i servizi container del display NVIDIA e li avvia, così torna il Pannello di controllo NVIDIA mancante o che va in crash.
+@gpu.tdr.name	Recupero timeout GPU
+@gpu.tdr.desc	Dà al driver 8 secondi invece di 2 prima che Windows resetti una GPU occupata, così le compilazioni di shader pesanti e le schermate di caricamento non vanno in crash con un TDR.
+@gpu.energy.name	Efficienza energetica GPU disattivata
+@gpu.energy.desc	Disattiva la modalità di efficienza energetica del kernel grafico, che abbassa le frequenze della GPU con carichi leggeri.
+@gpu.msi.name	Modalità interrupt MSI
+@gpu.msi.desc	Passa GPU, rete, NVMe, audio e controller USB agli interrupt message-signaled, con latenza più bassa degli interrupt a linea condivisa. Le macchine virtuali vengono saltate.
+@sub.gpu.nvidia	NVIDIA
+@gpu.nvlog.name	Log e telemetria del driver NVIDIA disattivati
+@gpu.nvlog.desc	Disattiva il tracer degli eventi del driver, le voci di log, l'invio della telemetria, le icone nell'area di notifica e l'indicatore DLSS, ed esclude dalla raccolta dati di NVIDIA.
+@gpu.nvpower.name	Risparmio energetico NVIDIA disattivato
+@gpu.nvpower.desc	Tiene le GPU NVIDIA fuori dagli stati di clock gating, power gating, GC6 e sospensione del collegamento PCIe, e disattiva il risparmio energetico dello schermo. Solo desktop: consumi e temperature in idle più alti.
+@gpu.nvecc.name	ECC e scrubbing memoria NVIDIA disattivati
+@gpu.nvecc.desc	Disattiva i controlli ECC e lo scrubbing della memoria video sulle schede GeForce (le schede workstation vengono saltate) e silenzia le maschere di log dettagliate del driver.
+@gpu.nvprofile.name	Profilo impostazioni 3D NVIDIA
+@gpu.nvprofile.desc	Imposta le impostazioni 3D globali direttamente tramite il driver NVIDIA, senza strumenti esterni: modalità bassa latenza, un frame pre-renderizzato, cache shader illimitata, ottimizzazione threaded, frequenza di aggiornamento massima, e antialiasing forzato dal driver, FXAA, nitidezza, Ansel e Whisper Mode disattivati. Desktop forza anche il V-Sync disattivato, preferisce le prestazioni massime e disattiva il triplo buffering. Effetto immediato, senza riavvio.
+@gpu.nvprofile.opt.desktop	Desktop
+@gpu.nvprofile.opt.laptop	Portatile
+@sub.gpu.amd	AMD
+@gpu.amdfeat.name	Extra del driver AMD disattivati
+@gpu.amdfeat.desc	Disattiva Radeon Chill, gli agganci Anti-Lag del driver, Radeon Boost, la sospensione ULPS e USU, e imposta il profilo 3D su prestazioni.
+@gpu.amdpower.name	Risparmio energetico AMD disattivato
+@gpu.amdpower.desc	Forza gli stati DPM alti e disattiva clock gating, power gating, light sleep e PCIe ASPM sulle schede Radeon. Solo desktop: consumi e temperature in idle più alti.
+@tab.look	Aspetto
+@sub.look.taskbar	Barra delle applicazioni
+@look.widgets.name	Widget e notizie disattivati
+@look.widgets.desc	Disattiva tramite criteri la bacheca dei widget, notizie e interessi e i feed di Windows, così spariscono il pulsante sulla barra e il feed in background.
+@look.taskview.name	Pulsante Visualizzazione attività disattivato
+@look.taskview.desc	Toglie il pulsante Visualizzazione attività dalla barra delle applicazioni. Win+Tab la apre ancora.
+@look.chaticon.name	Icone Chat e Riunione immediata disattivate
+@look.chaticon.desc	Toglie le icone Chat di Teams e Riunione immediata dalla barra delle applicazioni.
+@look.searchbox.name	Ricerca sulla barra delle applicazioni
+@look.searchbox.desc	Scegli come appare la ricerca sulla barra delle applicazioni.
+@look.searchbox.opt.icon	Solo icona
+@look.searchbox.opt.hidden	Nascosta
+@look.searchbox.opt.box	Casella di ricerca
+@look.auxpins.name	Aggiunte automatiche alla barra disattivate
+@look.auxpins.desc	Impedisce a Windows di aggiungere da solo alla barra delle applicazioni Outlook, Copilot, LinkedIn, Dev Home, Clipchamp, Collegamento al telefono, To Do, Teams e altre app.
+@look.endtask.name	Termina attività sulla barra
+@look.endtask.desc	Aggiunge "Termina attività" al menu del tasto destro delle app sulla barra, così puoi chiudere un'app bloccata senza Gestione attività.
+@look.clock.name	Secondi e percentuale della batteria
+@look.clock.desc	Mostra i secondi nell'orologio della barra e la percentuale della batteria accanto alla sua icona.
+@look.tray.name	Mostra tutte le icone dell'area di notifica
+@look.tray.desc	Mostra sempre tutte le icone dell'area di notifica invece di nasconderle dietro la freccia.
+@look.badges.name	Badge e lampeggio sulla barra disattivati
+@look.badges.desc	Disattiva i badge con il numero di non letti sulle app della barra e impedisce ai pulsanti di lampeggiare per chiedere attenzione.
+@look.peek.name	Aero Peek disattivato
+@look.peek.desc	Disattiva l'anteprima del desktop dall'angolo della barra e le anteprime dal vivo delle finestre che mostra.
+@look.notifcenter.name	Centro notifiche disattivato
+@look.notifcenter.desc	Toglie il centro notifiche e il riquadro del calendario dall'orologio della barra. Le notifiche che compaiono si vedono comunque.
+@look.combine.name	Raggruppa i pulsanti della barra
+@look.combine.desc	Scegli quando le finestre della stessa app vengono raggruppate in un solo pulsante con le etichette nascoste.
+@look.combine.opt.always	Sempre
+@look.combine.opt.full	Quando la barra è piena
+@look.combine.opt.never	Mai
+@look.taskbarleft.name	Barra delle applicazioni a sinistra
+@look.taskbarleft.desc	Allinea le icone della barra a sinistra come in Windows 10 invece che al centro.
+@look.taskbarsmall.name	Pulsanti della barra piccoli
+@look.taskbarsmall.desc	Usa pulsanti più piccoli sulla barra, così ci stanno più app.
+@sub.look.theme	Tema
+@look.dark.name	Modalità scura
+@look.dark.desc	Passa Windows e le app al tema scuro.
+@look.transparency.name	Effetti di trasparenza disattivati
+@look.transparency.desc	Disattiva la sfocatura trasparente in barra delle applicazioni, Start e finestre.
+@look.visualfx.name	Effetti visivi per le prestazioni
+@look.visualfx.desc	Usa il preset prestazioni "personalizzato": niente animazioni di riduzione delle finestre, dei menu e della barra delle applicazioni, niente scorrimento fluido, menu immediati, ma mantiene i caratteri ClearType e il contenuto delle finestre durante il trascinamento.
+@look.accentbars.name	Colore principale sulle barre del titolo
+@look.accentbars.desc	Mostra il colore principale sulle barre del titolo e sui bordi delle finestre, e su Start e la barra delle applicazioni.
+@look.autocolor.name	Colore principale dallo sfondo
+@look.autocolor.desc	Impedisce a Windows di scegliere un nuovo colore principale ogni volta che cambia lo sfondo, e mantiene cursore e icone del desktop quando cambi tema.
+@look.jpeg.name	Sfondo a piena qualità
+@look.jpeg.desc	Impedisce a Windows di ricomprimere lo sfondo in JPEG all'85% di qualità.
+@look.screensaver.name	Screen saver disattivato
+@look.screensaver.desc	Disattiva lo screen saver. Lo schermo si spegne comunque con il timer di risparmio energetico.
+@look.lighting.name	Illuminazione dinamica disattivata
+@look.lighting.desc	Impedisce a Windows di controllare l'illuminazione RGB di tastiera, mouse e altri dispositivi, così il controllo resta al software del produttore.
+@sub.look.windows	Finestre e Alt+Tab
+@look.alttab.name	Alt+Tab
+@look.alttab.desc	Scegli cosa mostra Alt+Tab.
+@look.alttab.opt.windows	Solo le finestre aperte
+@look.alttab.opt.classic	Icone classiche
+@look.alttab.opt.default	Predefinito di Windows
+@look.snap.name	Riquadro dei layout di ancoraggio disattivato
+@look.snap.desc	Impedisce alla griglia dei layout di ancoraggio di comparire quando passi sul pulsante di ingrandimento di una finestra. Win+Z la apre ancora.
+@look.shake.name	Scuoti per ridurre disattivato
+@look.shake.desc	Impedisce alle altre finestre di ridursi a icona quando scuoti la barra del titolo di una finestra.
+@sub.look.start	Menu Start
+@look.startpins.name	Elementi aggiunti a Start puliti
+@look.startpins.desc	Sostituisce gli elementi predefiniti di Start (pubblicità dello Store, Office, Xbox e altri) con solo Impostazioni, Esplora file e Terminale. Puoi aggiungerne altri dopo.
+@look.startrec.name	Consigli in Start disattivati
+@look.startrec.desc	Nasconde in Start la sezione Consigliati, le app più usate, le app aggiunte di recente, i file recenti e i siti web consigliati.
+@look.startlayout.name	Layout di Start
+@look.startlayout.desc	Mostra più elementi aggiunti e meno consigli, e apre Tutte le app come elenco.
+@look.startfolders.name	Nascondi le cartelle in Start
+@look.startfolders.desc	Lascia accanto al pulsante di accensione in Start solo il collegamento a Impostazioni e nasconde Documenti, Download, Esplora file, Musica, Immagini, Video, Rete e la cartella personale.
+@sub.look.explorer	Esplora file
+@look.thispc.name	Nascondi le cartelle di Questo PC
+@look.thispc.desc	Nasconde da Questo PC i collegamenti a Desktop, Documenti, Download, Musica, Immagini, Video e Oggetti 3D, lasciando solo le unità.
+@look.gallery.name	Pulizia del riquadro di spostamento
+@look.gallery.desc	Toglie dal riquadro di spostamento di Esplora file Galleria, Home, Rete e le voci duplicate delle unità rimovibili.
+@look.extensions.name	Estensioni dei file e percorso completo
+@look.extensions.desc	Mostra le estensioni dei file come .exe e .pdf, mostra il percorso completo nella barra del titolo e nasconde i suggerimenti al passaggio sui file.
+@look.explorerstyle.name	Layout di Esplora file
+@look.explorerstyle.desc	Apre Esplora file su Questo PC, usa una spaziatura compatta, nasconde le caselle di selezione degli elementi e mostra la finestra di copia dettagliata.
+@look.shortcut.name	Niente suffisso "- Collegamento"
+@look.shortcut.desc	I nuovi collegamenti prendono solo il nome del file, senza " - Collegamento".
+@look.hidden.name	Mostra file nascosti e di sistema
+@look.hidden.desc	Mostra in Esplora file i file nascosti e i file protetti del sistema operativo.
+@look.thispcdesk.name	Questo PC sul desktop
+@look.thispcdesk.desc	Mostra l'icona Questo PC sul desktop.
+@look.recyclebin.name	Cestino sul desktop
+@look.recyclebin.desc	Si assicura che l'icona del Cestino sia sul desktop.
+@look.iconcache.name	Cache delle icone più grande
+@look.iconcache.desc	Permette a Esplora file di tenere fino a 4096 icone in cache, così le cartelle con molti tipi di file non ridisegnano le icone.
+@look.confirmdel.name	Chiedi prima di eliminare i file
+@look.confirmdel.desc	Mostra una conferma ogni volta che elimini un file o lo sposti nel Cestino.
+@sub.look.menus	Menu
+@look.classicmenu.name	Menu contestuale classico
+@look.classicmenu.desc	Riporta il menu completo del tasto destro di Windows 10, senza il passaggio "Mostra altre opzioni".
+@look.takeown.name	Voce "Diventa proprietario"
+@look.takeown.desc	Aggiunge "Diventa proprietario" al menu del tasto destro di file, DLL e cartelle (escluse quelle di sistema), così ottieni l'accesso ai file bloccati con un clic.
+@look.ctxclean.name	Pulizia del menu contestuale
+@look.ctxclean.desc	Toglie dal menu del tasto destro Condividi, Risoluzione problemi di compatibilità, Trasmetti al dispositivo, Includi nella raccolta e Centro sincronizzazione.
+@look.newmenu.name	Voci del menu Nuovo
+@look.newmenu.desc	Aggiunge File batch, Script PowerShell e File del Registro di sistema al menu Nuovo del tasto destro.
+@look.powfiles.name	Importa piani energetici .pow
+@look.powfiles.desc	Ti permette di importare un file di piano energetico .pow con un doppio clic.
+@sub.look.lock	Blocco e accesso
+@look.startsound.name	Suono di avvio disattivato
+@look.startsound.desc	Disattiva il suono di avvio di Windows.
+@look.logonbg.name	Sfondo di accesso semplice
+@look.logonbg.desc	Mostra un colore uniforme dietro il riquadro di accesso invece dell'immagine sfocata della schermata di blocco.
+@sub.look.motion	Movimento
+@look.xamlanim.name	Animazioni delle app XAML disattivate
+@look.xamlanim.desc	Disattiva le animazioni di scorrimento e dissolvenza in Impostazioni, Start e nelle altre app XAML. In alcune build di Windows 11 lascia riquadri e Start disegnati a metà, quindi usalo solo se funziona bene sul tuo PC.
+@look.shellanim.name	Animazioni e ombre della shell disattivate
+@look.shellanim.desc	Disattiva le animazioni dei parametri di sistema, le ombre delle finestre di DWM e l'animazione di scorrimento fluido della rotellina.
+@sub.look.viewer	Visualizzatore foto
+@look.photoviewer.name	Visualizzatore foto di Windows
+@look.photoviewer.desc	Riporta il veloce Visualizzatore foto classico di Windows e lo rende predefinito per JPG, PNG, GIF, BMP, TIFF, ICO e gli altri tipi di immagine comuni. Utile dopo aver rimosso l'app Foto.
+@tab.mem	Memoria
+@sub.mem.kernel	Memoria del kernel
+@mem.kernel.name	Kernel sempre in RAM
+@mem.kernel.desc	Impedisce a Windows di spostare su disco il codice del kernel e dei driver e disattiva la combinazione delle pagine. Conviene solo con 12 GB di RAM o più.
+@mem.svchost.name	Raggruppa gli host dei servizi
+@mem.svchost.desc	Esegue i servizi di Windows in pochi processi svchost condivisi invece che uno per servizio, risparmiando memoria e overhead dei processi.
+@mem.fth.name	Fault Tolerant Heap disattivato
+@mem.fth.desc	Impedisce a Windows di applicare in silenzio shim dell'heap più lenti e anti-crash alle app che sono già andate in crash.
+@sub.mem.cache	Prefetch e cache
+@mem.pagefile.name	Dimensione del file di paging
+@mem.pagefile.desc	Quanto è grande il file di paging su C:. Gestito dal sistema lascia che Windows lo ingrandisca quando la RAM non basta ed è la scelta giusta per quasi tutti i PC. Una dimensione fissa gli impedisce di crescere e restringersi e mantiene funzionanti i dump dei crash; non rende i giochi più veloci. Non c'è un'opzione per disattivarlo, di proposito: senza file di paging giochi e app vanno in crash quando la RAM si riempie.
+@mem.pagefile.opt.auto	Gestito dal sistema
+@mem.pagefile.opt.f4	Fisso 4 GB
+@mem.pagefile.opt.f8	Fisso 8 GB
+@mem.pagefile.opt.f16	Fisso 16 GB
+@mem.prefetch.name	Prefetch e SysMain disattivati
+@mem.prefetch.desc	Disattiva il prefetcher di avvio e delle app, Superfetch e il relativo tracing. Inutili sugli SSD, liberano memoria e attività del disco.
+@mem.compress.name	Compressione della memoria disattivata
+@mem.compress.desc	Impedisce a Windows di comprimere le pagine di memoria nella RAM. Con 4 GB o più risparmia tempo CPU; sui PC con poca RAM la compressione aiuta, quindi lì viene saltata.
+@mem.readyboost.name	Cache ReadyBoost disattivate
+@mem.readyboost.desc	Impedisce a Windows di creare cache ReadyBoost su chiavette USB e schede SD. Inutile con un SSD.
+@mem.inputpre.name	Precaricamento app di input disattivato
+@mem.inputpre.desc	Impedisce a Windows di tenere in memoria la tastiera virtuale e il pannello per la scrittura a mano nel caso servano.
+@tab.net	Rete
+@sub.net.tcp	Stack TCP/IP
+@net.tcpglobal.name	Impostazioni globali TCP
+@net.tcpglobal.desc	TCP orientato alla latenza: TCP Fast Open, proportional rate reduction, RACK e tail loss probe, finestra iniziale 10, RSS attivo, timestamp ed euristiche di window scaling disattivati. L'autotuning della finestra di ricezione resta normale.
+@net.throttle.name	Throttling di rete disattivato
+@net.throttle.desc	Impedisce allo scheduler multimediale di limitare il traffico di rete non multimediale mentre si riproducono audio o video.
+@net.ports.name	Più porte in uscita
+@net.ports.desc	Alza la porta dinamica più alta a 65534, così download pesanti e molte connessioni non esauriscono mai le porte.
+@net.afd.name	Buffer di invio Winsock
+@net.afd.desc	Porta a 2 KB la dimensione dei datagrammi che Winsock invia senza copiarli e mantiene attivi i buffer di invio dinamici, il che aiuta il traffico UDP dei giochi.
+@net.nagle.name	Conferme TCP immediate
+@net.nagle.desc	Invia subito gli ACK TCP e disattiva il raggruppamento di Nagle sugli adattatori cablati, abbassando la latenza nei giochi online.
+@net.tunnels.name	Adattatori tunnel IPv6 disattivati
+@net.tunnels.desc	Disattiva i tunnel Teredo, ISATAP e 6to4. Le chat di gruppo Xbox e alcuni giochi peer-to-peer usano Teredo, quindi lascialo stare se giochi su Xbox Live.
+@net.icmp.name	Reindirizzamenti ICMP disattivati
+@net.icmp.desc	Ignora i messaggi di reindirizzamento ICMP, che un dispositivo malevolo sulla tua rete potrebbe usare per deviare il tuo traffico.
+@net.ipv4.name	Preferisci IPv4
+@net.ipv4.desc	Fa usare a Windows IPv4 prima di IPv6 quando un sito li ha entrambi. IPv6 continua a funzionare. Aiuta con i provider le cui rotte IPv6 sono più lente.
+@net.repair.name	Ripara la rete
+@net.repair.desc	Rimette i servizi di rete ai loro tipi di avvio normali, riattiva i controlli di connessione, rinnova l'indirizzo IP e svuota le cache DNS, ARP e NetBIOS.
+@net.reset.name	Reimposta lo stack di rete
+@net.reset.desc	Riporta Winsock, TCP/IP e le impostazioni TCP ai valori predefiniti di Windows e rimuove i tweak Nagle per adattatore. Usalo quando internet smette di funzionare dopo i tweak. Richiede un riavvio; DNS personalizzati e IP statici vengono mantenuti.
+@sub.net.qos	Priorità del traffico
+@net.qos.name	Banda QoS riservata disattivata
+@net.qos.desc	Imposta allo 0% la banda che Windows può riservare al traffico QoS, lasciandola tutta alle tue app.
+@net.gameqos.name	Priorità del traffico dei giochi
+@net.gameqos.desc	Marca i pacchetti dei giochi online più diffusi con DSCP 46 (expedited forwarding), così i router che rispettano il QoS li inviano per primi. Copre CS2, Valorant, Fortnite, Apex, CoD, Overwatch 2, Rocket League, League, Dota 2, PUBG, Rust, Siege, Tarkov, GTA V, Roblox, Minecraft, The Finals e Battlefield 2042.
+@net.dop2p.name	Condivisione aggiornamenti (Ottimizzazione recapito) disattivata
+@net.dop2p.desc	Scarica gli aggiornamenti di Windows e dello Store solo da Microsoft, senza caricarli o scaricarli da altri PC.
+@net.dolimits.name	Limiti di Ottimizzazione recapito
+@net.dolimits.desc	Limita i download degli aggiornamenti al 10% della banda in background e al 70% in primo piano, e il caricamento verso altri PC a 500 GB al mese. Usa i due cursori qui accanto per i tuoi limiti.
+@net.bits.name	Limite di banda BITS
+@net.bits.desc	Limita i trasferimenti in background (Windows Update, Store) a 10 KB/s tra le 8:00 e le 17:00, così non competono mai con i tuoi giochi durante il giorno.
+@sub.net.dns	Risoluzione dei nomi
+@net.dnsserver.name	Server DNS
+@net.dnsserver.desc	Quali server DNS usano i tuoi adattatori cablati e Wi-Fi. I resolver pubblici sono spesso più veloci e affidabili di quelli del provider, ma i risultati dipendono da dove vivi. Quad9 e AdGuard bloccano anche domini noti di malware e pubblicità. Automatico torna a quelli forniti dal router. Su Windows 11 puoi poi attivare il DNS crittografato in Impostazioni, Rete, DNS.
+@net.dnsserver.opt.auto	Automatico (dal router)
+@net.dnsserver.opt.cloudflare	Cloudflare
+@net.dnsserver.opt.quad9	Quad9 (blocca malware)
+@net.dnsserver.opt.google	Google
+@net.dnsserver.opt.adguard	AdGuard (blocca pubblicità)
+@net.dns.name	Ottimizzazione del client DNS
+@net.dns.desc	Ricorda le ricerche fallite per soli 5 secondi, invia le query a tutti gli adattatori in un ordine fisso invece del riordino intelligente e risponde alle query ripetute senza raggrupparle.
+@net.llmnr.name	LLMNR disattivato
+@net.llmnr.desc	Disattiva Link-Local Multicast Name Resolution. A casa serve raramente ed è un metodo comune per rubare gli hash delle password sulle reti condivise.
+@net.netbios.name	NetBIOS su TCP/IP disattivato
+@net.netbios.desc	Disattiva il vecchio servizio nomi NetBIOS e la ricerca LMHOSTS su ogni adattatore. La condivisione file moderna non ne ha bisogno e chiacchiera di continuo sulla rete.
+@net.wpad.name	Rilevamento automatico del proxy disattivato
+@net.wpad.desc	Disattiva WPAD, che cerca uno script proxy su ogni rete. Risparmia una ricerca alla connessione e chiude un noto trucco di spoofing.
+@net.flushdns.name	Svuota la cache DNS
+@net.flushdns.desc	Cancella le risposte DNS in cache. Utile dopo aver cambiato server DNS o quando un sito si è spostato.
+@sub.net.nic	Adattatore
+@net.nicpower.name	Risparmio energetico dell'adattatore disattivato
+@net.nicpower.desc	Disattiva Energy Efficient Ethernet, Green Ethernet, la sospensione selettiva, wake-on-LAN e le altre funzioni di risparmio sugli adattatori cablati, e impedisce a Windows di spegnere gli adattatori.
+@net.niclatency.name	Impostazioni di latenza dell'adattatore
+@net.niclatency.desc	Disattiva interrupt moderation, controllo di flusso, large send e receive coalescing sugli adattatori cablati, mantiene attivo l'offload dei checksum e imposta buffer ragionevoli. Gli adattatori veloci da 2,5G in su mantengono l'interrupt moderation.
+@net.bindings.name	Protocolli di rilevamento disattivati
+@net.bindings.desc	Disattiva LLDP e il mapper e responder della topologia di livello collegamento su tutti i profili di rete. La Mappa di rete nel Pannello di controllo smette di funzionare.
+@net.wifi.name	Connessione automatica Wi-Fi disattivata
+@net.wifi.desc	Impedisce a Windows di collegarsi agli hotspot aperti suggeriti da Wi-Fi Sense o dal produttore del PC, e scollega il Wi-Fi quando colleghi un cavo.
+@net.newnetwork.name	Richiesta per le nuove reti disattivata
+@net.newnetwork.desc	Impedisce a Windows di chiedere se una rete appena collegata è pubblica o privata.
+@net.bluetooth.name	Radio Bluetooth disattivata
+@net.bluetooth.desc	Spegne la radio Bluetooth tramite criteri, per i PC senza dispositivi Bluetooth. Vedi anche i servizi Bluetooth.
+@net.wifisvc.name	Servizio Wi-Fi disattivato
+@net.wifisvc.desc	Disattiva il servizio Wi-Fi e Wi-Fi Direct, per i desktop che usano solo il cavo. Il Wi-Fi smette di funzionare del tutto.
+@net.vpn.name	Servizi VPN e proxy disattivati
+@net.vpn.desc	Disattiva la VPN integrata (SSTP, IPsec), l'accesso remoto e i servizi proxy automatici. Le app VPN di terze parti come WireGuard hanno i propri e continuano a funzionare.
+@sub.net.smb	Condivisione file
+@net.smb.name	Ottimizzazione della condivisione file
+@net.smb.desc	Rimuove il limite di banda SMB, mantiene attivi gli oplock, alza il limite di comandi del client e tiene aperte le connessioni inattive per 60 secondi.
+@net.adminshares.name	Condivisioni amministrative disattivate
+@net.adminshares.desc	Impedisce a Windows di creare all'avvio le condivisioni nascoste C$, D$ e ADMIN$. Gli strumenti di amministrazione remota che le usano smettono di funzionare.
+@net.smbsecure.name	Protezione del client di condivisione file
+@net.smbsecure.desc	Blocca gli accessi guest non sicuri alle cartelle condivise e richiede la firma SMB, come fa Windows 11 24H2 per impostazione predefinita. I vecchi NAS e router che consentono solo l'accesso guest smettono di funzionare e la firma costa un po' di velocità sui collegamenti molto veloci.
+@net.dobg.name	Limite download aggiornamenti in background
+@net.dobg.desc	La banda massima che Windows Update e lo Store possono usare per i download in background. Automatico lascia che Windows si adatti al resto del traffico.
+@net.dofg.name	Limite download aggiornamenti in primo piano
+@net.dofg.desc	La banda massima che Windows Update e lo Store possono usare quando avvii tu un download.
+@tab.prv	Privacy
+@sub.prv.telemetry	Telemetria
+@prv.telemetry.name	Dati di diagnostica disattivati
+@prv.telemetry.desc	Imposta i dati di diagnostica al livello minimo (Sicurezza), disattiva gli esperimenti, la pipeline dei dati commerciali, l'invio del nome del dispositivo, le build di Windows Insider, i download OneSettings e la trascrizione degli eventi, e nasconde le richieste di consenso.
+@prv.feedback.name	Richieste di feedback disattivate
+@prv.feedback.desc	Impedisce a Windows di chiederti come ti trovi e nasconde le notifiche di feedback.
+@prv.wer.name	Segnalazione errori Windows disattivata
+@prv.wer.desc	Disattiva l'invio dei crash a Microsoft: niente upload, niente archivio, niente richieste di consenso e niente dati aggiuntivi. I dump dei crash per uso tuo restano disponibili.
+@prv.adid.name	ID pubblicità disattivato
+@prv.adid.desc	Disattiva l'ID pubblicità che le app usano per mostrarti annunci personalizzati tra un'app e l'altra.
+@prv.weblang.name	Elenco lingue per i siti web disattivato
+@prv.weblang.desc	Impedisce a Windows di inviare ai siti l'elenco delle lingue installate, che possono usare per identificarti.
+@prv.autologgers.name	Autologger diagnostici disattivati
+@prv.autologgers.desc	Ferma le sessioni di traccia all'avvio che alimentano telemetria e diagnostica (SQM, telemetria di installazione, sessione Wi-Fi, NetCore, NTFS, ReFS, spooler, UBPM e altre).
+@prv.logging.name	Log diagnostici disattivati
+@prv.logging.desc	Disattiva il logger globale WDI, Sleep Study, i log del framework dei driver e i canali di eventi diagnostici di DCOM, WLAN, Bluetooth, NLA e Criteri di gruppo.
+@prv.diag.name	Diagnostica programmata disattivata
+@prv.diag.desc	Impedisce a Windows di eseguire gli strumenti di risoluzione dei problemi secondo una pianificazione e di scaricare nuovi pacchetti da Microsoft.
+@prv.ceip.name	Programma esperienza clienti disattivato
+@prv.ceip.desc	Esclude dai programmi di miglioramento dell'esperienza utente di Windows, App-V, Internet Explorer e Messenger, dall'invio SQM, dalla vecchia segnalazione errori e dall'invio del ticket di attivazione.
+@prv.mrt.name	Strumento di rimozione malware disattivato
+@prv.mrt.desc	Impedisce a Windows Update di installare l'MSRT mensile e di inviare a Microsoft i dati sulle infezioni.
+@prv.office.name	Telemetria di Office disattivata
+@prv.office.desc	Impedisce a Microsoft Office 2016 e successivi di inviare dati dei clienti, metriche di qualità e telemetria del client, e disattiva le esperienze connesse di Office (immagini online, traduzione, presenza nella co-modifica).
+@prv.suggest.name	Suggerimenti e contenuti consumer disattivati
+@prv.suggest.desc	Disattiva i suggerimenti di Windows, le funzioni Spotlight, le app "suggerite" che si installano da sole, le esperienze personalizzate, i suggerimenti di terze parti, le promozioni di app nel menu di condivisione e i promemoria sull'account.
+@prv.helplinks.name	Guida e collegamenti online disattivati
+@prv.helplinks.desc	Impedisce a Guida, Visualizzatore eventi e Assistente ricerca di scaricare titoli, risultati della Knowledge Base e contenuti online, e disattiva la registrazione guidata.
+@prv.mediaplayer.name	Dati di Media Player disattivati
+@prv.mediaplayer.desc	Impedisce a Windows Media Player di tracciare l'utilizzo e di scaricare online licenze DRM e informazioni sui file multimediali.
+@prv.appcompat.name	Telemetria di compatibilità delle app disattivata
+@prv.appcompat.desc	Disattiva l'agente Application Impact Telemetry, l'inventario dei programmi, il tracciamento delle installazioni, il campionamento delle API e la segnalazione dell'impronta delle app.
+@prv.ifeoblock.name	Programmi di telemetria e promozione disattivati
+@prv.ifeoblock.desc	Impedisce del tutto l'avvio del runner di telemetria di compatibilità, dell'aggregatore di telemetria, del feature loader, dell'installer di Bing Chat e dei programmi che promuovono l'aggiornamento di Windows.
+@prv.compatengine.name	Motore di compatibilità delle app disattivato
+@prv.compatengine.desc	Disattiva il motore che applica le correzioni di compatibilità ai programmi vecchi. Fa risparmiare un po' di tempo all'avvio di ogni app, ma alcuni giochi e strumenti vecchi smettono di funzionare finché non lo riattivi.
+@prv.devtel.name	Telemetria degli strumenti per sviluppatori disattivata
+@prv.devtel.desc	Disattiva la telemetria di .NET CLI, Docker CLI, Google Cloud SDK, Visual Studio e VS Code per tutto il computer.
+@prv.fwblock.name	Blocco della telemetria nel firewall
+@prv.fwblock.desc	Aggiunge regole firewall in uscita che impediscono al servizio Esperienze utente connesse (DiagTrack) e a Segnalazione errori Windows di raggiungere internet.
+@prv.census.name	Device Census disattivato
+@prv.census.desc	Blocca DeviceCensus.exe, che fa l'inventario di hardware e app e lo invia a Microsoft.
+@sub.prv.tasks	Attività in background
+@prv.tasktel.name	Attività di telemetria disattivate
+@prv.tasktel.desc	Disattiva le attività pianificate che raccolgono e inviano la telemetria: Compatibility Appraiser, CEIP, feedback, flighting, SQM, sostenibilità e informazioni d'uso, invio della coda degli errori, informazioni sul dispositivo e i raccoglitori dei dati di diagnostica.
+@prv.tasksync.name	Attività di sincronizzazione e cloud disattivate
+@prv.tasksync.desc	Disattiva le attività che sincronizzano le impostazioni di input, tema e lingua, salvano nel cloud l'elenco delle tue app, collegano gli account di lavoro, scaricano modelli vocali e linguistici, aggiornano mappe e metadati dei dispositivi e mostrano richieste su account e posizione.
+@sub.prv.perms	Autorizzazioni delle app
+@prv.appperm.name	Accesso delle app ai tuoi dati disattivato
+@prv.appperm.desc	Nega alle app dello Store l'accesso ad account, contatti, calendario, email, messaggi, cronologia chiamate, telefono, attività, notifiche, posizione, movimento e diagnostica. Puoi comunque consentirlo alle singole app nelle Impostazioni.
+@prv.appsensors.name	Accesso delle app a sensori e radio disattivato
+@prv.appsensors.desc	Nega alle app dello Store l'accesso a Bluetooth, radio, dati cellulare, eye tracker, sensori di presenza, percezione spaziale, attivazione vocale, acquisizione dello schermo e generazione di testo e immagini con l'IA.
+@prv.consent.name	Interruttori della privacy nelle Impostazioni disattivati
+@prv.consent.desc	Disattiva per tutti gli utenti ogni interruttore in Impostazioni > Privacy, tranne fotocamera e microfono, che restano consentiti. Gli interruttori di Bluetooth, Wi-Fi e radio non vengono toccati.
+@prv.bgapps.name	App in background disattivate
+@prv.bgapps.desc	Impedisce alle app dello Store di girare in background quando non le stai usando.
+@sub.prv.location	Posizione
+@prv.location.name	Posizione e sensori disattivati
+@prv.location.desc	Disattiva il servizio di localizzazione, il provider di posizione di Windows, lo scripting della posizione e i sensori, e impedisce alla ricerca di usare la tua posizione.
+@prv.findmy.name	Trova il mio dispositivo disattivato
+@prv.findmy.desc	Disattiva Trova il mio dispositivo, che invia regolarmente la posizione di questo PC al tuo account Microsoft.
+@sub.prv.sync	Sincronizzazione e dispositivi
+@prv.settingsync.name	Sincronizzazione delle impostazioni disattivata
+@prv.settingsync.desc	Impedisce a Windows di sincronizzare tema, password, lingua e altre impostazioni con il tuo account Microsoft.
+@prv.activity.name	Cronologia attività disattivata
+@prv.activity.desc	Impedisce a Windows di raccogliere le app e i file che apri e di inviare quella sequenza temporale a Microsoft.
+@prv.mdm.name	Registrazione alla gestione dispositivi disattivata
+@prv.mdm.desc	Impedisce che questo PC venga registrato nella gestione dispositivi (MDM) di un'azienda e disattiva l'attestazione dell'integrità del dispositivo. Non usarlo su un PC di lavoro che ne ha bisogno.
+@prv.lockscreen.name	Fotocamera e notifiche nella schermata di blocco disattivate
+@prv.lockscreen.desc	Toglie la scorciatoia della fotocamera dalla schermata di blocco e nasconde lì le notifiche delle app, così nessuno vede i tuoi messaggi o scatta foto senza accedere.
+@prv.push.name	Notifiche cloud disattivate
+@prv.push.desc	Impedisce alle app di ricevere notifiche push e aggiornamenti dei riquadri tramite il servizio cloud delle notifiche di Windows.
+@sub.prv.typing	Digitazione e voce
+@prv.typing.name	Dati di digitazione e input penna disattivati
+@prv.typing.desc	Disattiva le informazioni sulla digitazione, la previsione del testo, la correzione automatica e il controllo ortografico sulle tastiere virtuale e fisica, e impedisce a Windows di imparare la tua grafia e il tuo modo di scrivere.
+@prv.voice.name	Voce e riconoscimento vocale disattivati
+@prv.voice.desc	Ferma l'attivazione vocale predefinita e nella schermata di blocco e impedisce a Windows di scaricare e aggiornare i modelli di riconoscimento vocale.
+@prv.crossdevice.name	Ripresa tra dispositivi disattivata
+@prv.crossdevice.desc	Blocca CrossDeviceResume.exe, che propone di continuare sul PC le app aperte sul telefono.
+@prv.cliphist.name	Cronologia degli appunti disattivata
+@prv.cliphist.desc	Disattiva la cronologia degli appunti (Win+V), così testo e immagini copiati non vengono conservati dopo averli incollati.
+@prv.cloudclip.name	Appunti nel cloud disattivati
+@prv.cloudclip.desc	Impedisce che la cronologia degli appunti si sincronizzi con altri dispositivi tramite il tuo account Microsoft.
+@prv.recent.name	Tracciamento dei file recenti disattivato
+@prv.recent.desc	Impedisce a Windows di tracciare i file aperti di recente e le jump list, nasconde gli elementi frequenti e recenti in Accesso rapido e svuota l'elenco quando esci.
+@prv.smartscreen.name	SmartScreen disattivato
+@prv.smartscreen.desc	Disattiva i controlli SmartScreen per le app scaricate, le app dello Store e gli allegati e impedisce l'avvio di smartscreen.exe. I programmi sconosciuti non verranno più controllati prima di partire.
+@prv.biometrics.name	Biometria disattivata
+@prv.biometrics.desc	Disattiva tramite criteri l'accesso con volto e impronta di Windows Hello. Usalo solo se non accedi mai con il volto o un'impronta.
+@prv.hostsclean.name	Pulisci il file hosts
+@prv.hostsclean.desc	Rimuove le voci di blocco 0.0.0.0 che altri strumenti hanno aggiunto al file hosts. La telemetria resta bloccata dai criteri qui sopra e Defender smette di segnalare il file hosts. Una copia di backup viene tenuta nella cartella dati di cley.
+@sub.prv.search	Ricerca
+@prv.websearch.name	Risultati web nella ricerca disattivati
+@prv.websearch.desc	Tiene locale la Ricerca di Windows: niente risultati di Bing, suggerimenti web, contenuti cloud o evidenziazioni quando scrivi in Start.
+@prv.cortana.name	Cortana disattivata
+@prv.cortana.desc	Disattiva Cortana ovunque: sopra la schermata di blocco, negli account di lavoro, durante l'installazione e in modalità ambiente.
+@prv.indexscope.name	Ambito dell'indicizzazione
+@prv.indexscope.desc	Impedisce all'indicizzatore di indicizzare la posta di Outlook, gli elementi crittografati e le unità rimovibili, lo mette in pausa a batteria e nelle modalità di risparmio energetico, blocca i componenti aggiuntivi di terze parti e disattiva il rilevamento automatico della lingua.
+@sub.prv.security	Funzioni di sicurezza
+@prv.phishing.name	Protezione avanzata dal phishing disattivata
+@prv.phishing.desc	Disattiva la funzione di Defender che controlla dove digiti la password di Windows e avvisa dei siti di phishing.
+@prv.appfiles.name	Accesso delle app ai tuoi file disattivato
+@prv.appfiles.desc	Le app dello Store non possono più aprire le cartelle Documenti, Immagini, Video, Musica e Download né sfogliare le unità. I programmi desktop non cambiano. App come Foto e Lettore multimediale aprono solo i file che scegli tu.
+@tab.sto	Archiviazione
+@sub.sto.clean	Pulizia
+@sto.cleantemp.name	File temporanei
+@sto.cleantemp.desc	Elimina le cartelle temporanee, la cache dei download di Windows Update e di Ottimizzazione recapito, i file temporanei dei report degli errori, i vecchi dati di prefetch, i download di Edge Update, i log di traccia della telemetria e le cache di miniature e icone. I file in uso vengono saltati.
+@sto.cleanmgr.name	Pulizia disco
+@sto.cleanmgr.desc	Avvia Pulizia disco di Windows con tutte le categorie sicure selezionate: log di installazione e aggiornamento, vecchi file di chkdsk, pacchetti driver, dump della memoria, report degli errori, file di Ottimizzazione recapito, BranchCache e vecchi file di sincronizzazione. Il Cestino e i Download non vengono mai toccati.
+@sto.component.name	Pulizia dell'archivio componenti
+@sto.component.desc	Rimuove dall'archivio componenti (WinSxS) i file degli aggiornamenti di Windows sostituiti. Richiede qualche minuto; dopo, gli aggiornamenti installati non si possono più disinstallare.
+@sto.leftovers.name	Windows.old e residui di installazione
+@sto.leftovers.desc	Elimina Windows.old dall'ultimo aggiornamento delle funzionalità, le cartelle vuote IIS e PerfLogs, la cartella dell'agente di aggiornamento di WinRE e i log DumpStack. Non potrai più tornare alla versione precedente di Windows.
+@sto.shader.name	Cache degli shader
+@sto.shader.desc	Svuota le cache degli shader di NVIDIA, AMD, Intel e DirectX. I giochi le ricostruiscono al primo avvio, il che risolve gli scatti dovuti a una cache danneggiata.
+@sto.shaderweekly.name	Pulizia settimanale degli shader
+@sto.shaderweekly.desc	Svuota le cache degli shader ogni domenica alle 03:00 con una piccola attività nascosta di cley.
+@sto.appcache.name	Cache delle app
+@sto.appcache.desc	Svuota la cache web di Windows e le cache di Discord e Spotify. Niente di quello che hai salvato viene rimosso; le app scaricano di nuovo quello che serve.
+@sto.eventlogs.name	Registri eventi
+@sto.eventlogs.desc	Svuota tutti i registri eventi di Windows. Non usarlo se stai cercando la causa di un problema, perché i registri sono le prove.
+@sto.links.name	Collegamenti rotti nel menu Start
+@sto.links.desc	Rimuove i collegamenti del menu Start che puntano a programmi che non esistono più, e le cartelle vuote che lasciano.
+@sto.shellcache.name	Reimposta Start e Ricerca
+@sto.shellcache.desc	Reimposta i dati del menu Start, della Ricerca e delle app componenti della shell. Risolve un menu Start rotto o vuoto, ma le app aggiunte a Start tornano a quelle predefinite.
+@sub.sto.fs	File system
+@sto.ntfs.name	Ottimizzazione NTFS
+@sto.ntfs.desc	Dà a NTFS più paged pool per la cache dei metadati, ferma i suggerimenti delle copie shadow del volume, disattiva la compressione NTFS e i nomi brevi 8.3 e si assicura che TRIM resti attivo.
+@sto.reserved.name	Archiviazione riservata disattivata
+@sto.reserved.desc	Libera i circa 7 GB che Windows tiene da parte per gli aggiornamenti. Gli aggiornamenti si installano comunque, usando il normale spazio libero.
+@sto.storagesense.name	Sensore memoria
+@sto.storagesense.desc	Scegli se Windows pulisce da solo i file temporanei. Attivo pulisce i file temporanei ogni mese e svuota il Cestino dopo 30 giorni, senza mai toccare Download o i file di OneDrive.
+@sto.storagesense.opt.on	Pulizia mensile
+@sto.storagesense.opt.off	Disattivato
+@sub.sto.nvme	Unità e alimentazione
+@sto.optimize.name	Ottimizza le unità ora
+@sto.optimize.desc	Avvia Ottimizza unità di Windows su ogni unità: TRIM sugli SSD, deframmentazione sui dischi rigidi. Usalo ogni tanto se l'ottimizzazione settimanale programmata è disattivata, così gli SSD mantengono la loro velocità di scrittura.
+@sto.nvmethrottle.name	Suggerimento di throttling termico NVMe disattivato
+@sto.nvmethrottle.desc	Impedisce al driver NVMe di Microsoft di aggiungere un proprio throttling termico in più oltre a quello del firmware dell'unità.
+@sto.nvmeidle.name	Stati a basso consumo NVMe disattivati
+@sto.nvmeidle.desc	Tiene le unità NVMe fuori dagli stati di risparmio energetico profondi per un primo accesso più rapido. Sui portatili si perde un po' di autonomia.
+@sto.linkpower.name	Risparmio energetico del collegamento di archiviazione disattivato
+@sto.linkpower.desc	Disattiva la gestione energetica del collegamento SATA (HIPM, DIPM), il parcheggio delle testine dei dischi rigidi e il risparmio in idle di StorPort sui desktop, così le unità rispondono subito.
+@sto.nativenvme.name	Driver NVMe nativo
+@sto.nativenvme.desc	Passa le unità NVMe al nuovo stack NVMe nativo di Windows Server 2025 su Windows 11 24H2 e successivi, per una latenza più bassa e più I/O casuale. Alcuni strumenti di backup e crittografia non lo supportano ancora.
+@sto.writecache.name	Cache di scrittura su tutti i dischi
+@sto.writecache.desc	Attiva la cache di scrittura e la considera protetta da interruzioni di corrente, il che velocizza le scritture. I dati ancora nella cache possono andare persi con un'improvvisa mancanza di corrente.
+@tab.win	Windows
+@sub.win.boot	Avvio e accesso
+@win.logon.name	Accesso più rapido
+@win.logon.desc	Mostra il desktop senza aspettare il timeout dell'animazione di accesso e impedisce agli script di accesso e di avvio di bloccare la shell.
+@win.oobe.name	Schermate di configurazione per i nuovi account disattivate
+@win.oobe.desc	Salta le schermate di account online, contratto di licenza, Wi-Fi, registrazione del produttore, privacy e voce di Cortana quando si configura un nuovo utente, imposta le scelte sulla privacy su disattivato e consente la configurazione senza internet.
+@win.faststart.name	Avvio rapido disattivato
+@win.faststart.desc	Disattiva lo spegnimento ibrido, così ogni spegnimento è completo. Risolve i driver e gli aggiornamenti che si applicano solo dopo un vero riavvio.
+@win.autochk.name	Controllo del disco all'avvio disattivato
+@win.autochk.desc	Toglie il conto alla rovescia prima di un controllo del disco programmato e salta il controllo automatico dell'unità C all'avvio. Puoi comunque eseguire chkdsk da solo.
+@win.bootmenu.name	Menu di avvio classico
+@win.bootmenu.desc	Usa il menu di avvio testuale, così F8 apre di nuovo la Modalità provvisoria e le altre opzioni di avvio.
+@win.verbose.name	Messaggi di stato dettagliati
+@win.verbose.desc	Mostra cosa sta facendo Windows durante avvio, accesso e spegnimento invece di "Attendere".
+@win.lkg.name	Opzione di avvio Ultima configurazione valida
+@win.lkg.desc	Permette a Windows di tornare all'ultima configurazione che si è avviata quando un driver o un'impostazione rompono l'avvio.
+@win.utc.name	Orologio hardware in UTC
+@win.utc.desc	Considera l'orologio della scheda madre in UTC, come fa Linux. Attivalo solo se fai dual boot, altrimenti l'ora sarà sbagliata del tuo fuso orario.
+@sub.win.explorer	Esplora file
+@win.previews.name	Anteprime al passaggio più rapide
+@win.previews.desc	Mostra le miniature della barra delle applicazioni e l'anteprima del desktop dopo 250 ms invece del ritardo predefinito.
+@win.newapps.name	Evidenziazione delle nuove app disattivata
+@win.newapps.desc	Impedisce a Start di evidenziare le app appena installate e di avvisarti.
+@win.netthumbs.name	Thumbs.db nelle cartelle di rete disattivato
+@win.netthumbs.desc	Impedisce a Esplora file di scrivere file nascosti di cache delle miniature nelle cartelle di rete condivise.
+@win.cloudrecent.name	File cloud in Recenti disattivati
+@win.cloudrecent.desc	Nasconde i file recenti del tuo account cloud Microsoft 365 e OneDrive nella Home di Esplora file e in Start.
+@win.shellfast.name	Latenza della shell
+@win.shellfast.desc	Chiude i server COM inattivi dopo 1 secondo, copia i file con I/O bufferizzato, disattiva i contatori dettagliati di catalogo e Win32k, smette di controllare le cartelle di rete per modifiche remote e salta la configurazione delle notifiche push all'avvio.
+@win.explorerfast.name	Velocità di Esplora file
+@win.explorerfast.desc	Apre le finestre delle cartelle in un processo separato, impedisce a Esplora file di cercare stampanti e condivisioni in rete, di indovinare il tipo di ogni cartella e di controllare lo spazio libero sui dischi, e risolve i collegamenti senza lente ricerche in rete.
+@win.storeopen.name	"Cerca un'app nello Store" disattivato
+@win.storeopen.desc	Aprendo un tipo di file sconosciuto non viene più proposto di cercare un'app nello Store o sul web.
+@win.longpaths.name	Percorsi di file lunghi
+@win.longpaths.desc	Permette alle app che lo supportano di usare percorsi più lunghi di 260 caratteri.
+@win.hiddentasks.name	Mostra le attività pianificate nascoste
+@win.hiddentasks.desc	Fa elencare all'Utilità di pianificazione le attività che Windows di solito nasconde.
+@win.psopen.name	Esegui .ps1 con il doppio clic
+@win.psopen.desc	Fa partire gli script PowerShell quando li apri e aggiunge "Esegui come amministratore" al loro menu. Comodo, ma uno script scaricato parte appena lo apri.
+@sub.win.power	Alimentazione e spegnimento
+@win.lid.name	Chiusura del coperchio
+@win.lid.desc	Cosa fa il portatile quando chiudi il coperchio, collegato alla corrente e a batteria. Modifica il piano energetico attivo. Ibernazione funziona solo se l'ibernazione è attiva.
+@win.lid.opt.sleep	Sospendi
+@win.lid.opt.plugged	Non fare nulla quando è collegato
+@win.lid.opt.hibernate	Iberna
+@win.lid.opt.nothing	Non fare nulla
+@win.shutdown.name	Spegnimento più rapido
+@win.shutdown.desc	Dà ad app e servizi 2 secondi per chiudersi allo spegnimento, poi li chiude senza chiedere. Salva prima il lavoro, perché un'app con modifiche non salvate non blocca più lo spegnimento.
+@sub.win.input	Tastiera, audio e accessibilità
+@win.stickykeys.name	Popup delle scorciatoie di accessibilità disattivati
+@win.stickykeys.desc	Impedisce a Tasti permanenti, Filtro tasti, Segnali acustici, Tasti del mouse e Contrasto elevato di comparire quando premi Maiusc cinque volte o tieni premuti tasti nei giochi, e impedisce l'avvio dell'Assistente vocale con Win+Invio.
+@win.keyboard.name	Scorciatoie e ripetizione della tastiera
+@win.keyboard.desc	Usa il ritardo di ripetizione dei tasti più breve, disattiva le combinazioni Alt+Maiusc e Ctrl+Maiusc per cambiare layout e mantiene Stamp come semplice tasto per lo screenshot.
+@win.numlock.name	Bloc Num attivo all'avvio
+@win.numlock.desc	Attiva Bloc Num nella schermata di accesso e per il tuo account, così il tastierino numerico funziona subito. Se all'avvio è ancora spento, attivalo nel BIOS o disattiva l'Avvio rapido.
+@win.sound.name	Suoni e attenuazione disattivati
+@win.sound.desc	Impedisce a Windows di abbassare l'altro audio durante le chiamate, disattiva i suoni delle notifiche e i bip di sistema e nasconde i dispositivi audio scollegati nel pannello audio.
+@win.usbnotify.name	Avvisi USB disattivati
+@win.usbnotify.desc	Nasconde le notifiche "Dispositivo USB non riconosciuto" e di caricatore lento, che spesso compaiono per dispositivi che funzionano benissimo.
+@win.terminal.name	Terminale come console predefinita
+@win.terminal.desc	Apre Prompt dei comandi e PowerShell in Windows Terminal invece della vecchia finestra della console.
+@win.powermenu.name	Opzioni del menu di alimentazione
+@win.powermenu.desc	Mostra Sospendi nel menu di alimentazione e permette di spegnere dalla schermata di accesso senza accedere.
+@win.hibernate.name	Ibernazione disattivata
+@win.hibernate.desc	Disattiva l'ibernazione sui desktop ed elimina hiberfil.sys, liberando uno spazio pari a buona parte della tua RAM. I portatili la mantengono, così una batteria scarica non ti fa perdere il lavoro.
+@win.modernsb.name	Modern Standby disattivato
+@win.modernsb.desc	Riporta i desktop alla classica sospensione S3 invece di Modern Standby, che tiene attive la rete e le attività in background durante la sospensione. Saltato sui PC con batteria.
+@sub.win.crash	Crash
+@win.crash.name	Dump dei crash e schermate blu
+@win.crash.desc	Salva un piccolo dump della memoria invece di uno completo, mostra i dettagli del codice di arresto e resta sulla schermata blu invece di riavviare, così puoi leggere cosa si è rotto.
+@sub.win.security	Sicurezza
+@win.uac.name	Livello di Controllo account utente
+@win.uac.desc	Quanto spesso Windows chiede prima che un'app faccia modifiche che richiedono i permessi di amministratore. Predefinito è l'impostazione di Windows. Non notificare mai permette a qualsiasi programma che avvii di modificare il sistema senza chiedere, quindi il malware entra in silenzio. Il Controllo account utente resta sempre attivo, perché disattivarlo del tutto rompe le app dello Store.
+@win.uac.opt.always	Notifica sempre
+@win.uac.opt.default	Predefinito
+@win.uac.opt.nodim	Notifica senza oscurare lo schermo
+@win.uac.opt.never	Non notificare mai
+@win.printnight.name	Protezione di Point and Print
+@win.printnight.desc	Solo gli amministratori possono installare driver di stampa, e Windows avvisa sempre prima di farlo. Chiude la falla PrintNightmare.
+@win.dcom.name	Protezione del sistema
+@win.dcom.desc	Richiede l'integrità dei pacchetti per l'attivazione DCOM remota, blocca l'autenticazione Basic non crittografata nel client WinRM, impedisce agli installer di girare sempre con privilegi elevati e disattiva il vecchio comando AT.
+@win.dma.name	Protezione DMA del kernel
+@win.dma.desc	Blocca i dispositivi Thunderbolt e USB4 esterni che non supportano il remapping DMA finché non accedi. Più sicuro contro gli attacchi DMA, ma alcune docking station smettono di funzionare.
+@win.filehistory.name	Cronologia file disattivata
+@win.filehistory.desc	Disattiva i backup di Cronologia file. Lascialo attivo se la usi per fare backup su un disco esterno.
+@win.firewall.name	Profili del firewall
+@win.firewall.desc	Tiene il firewall attivo per ogni tipo di rete, blocca le connessioni in entrata non richieste, consente quelle in uscita, ferma le risposte unicast al multicast e nasconde i popup "app bloccata".
+@win.defender.name	Microsoft Defender
+@win.defender.desc	Scegli quanto di Defender resta. Disattiva spegne tramite criteri la protezione in tempo reale, l'invio al cloud, l'invio dei campioni, le notifiche e i suoi logger. Rimuovi elimina servizi, driver e file. Prima disattiva la Protezione da manomissioni in Sicurezza di Windows.
+@win.defender.opt.keep	Mantieni (ottimizzato)
+@win.defender.opt.disable	Disattiva
+@win.defender.opt.remove	Rimuovi
+@win.coinstallers.name	App dei dispositivi installate automaticamente disattivate
+@win.coinstallers.desc	Impedisce a Windows di eseguire i co-installer dei dispositivi quando colleghi qualcosa, così mouse, tastiere e cuffie non installano più da soli le app del produttore (Razer Synapse, Logitech e altre). I driver si installano normalmente.
+@win.autorun.name	AutoRun disattivato
+@win.autorun.desc	Impedisce a Windows di avviare automaticamente programmi da chiavette USB, CD e condivisioni di rete quando li colleghi.
+@win.bitlocker.name	Crittografia automatica del dispositivo disattivata
+@win.bitlocker.desc	Impedisce a Windows di crittografare in silenzio l'unità di sistema con BitLocker durante l'installazione o dopo l'accesso con un account Microsoft. Non decrittografa le unità già crittografate.
+@win.pslog.name	Logging di PowerShell disattivato
+@win.pslog.desc	Disattiva il logging dei moduli e dei blocchi di script di PowerShell, che scrive nel registro eventi ogni script che esegui.
+@win.msaoptional.name	Account Microsoft facoltativo
+@win.msaoptional.desc	Permette alle app dello Store che lo supportano di funzionare con un account locale invece di chiederti di accedere con un account Microsoft.
+@win.nomsa.name	Blocca l'aggiunta di account Microsoft
+@win.nomsa.desc	Impedisce di aggiungere nuovi account Microsoft a Windows. Gli account che accedono già con uno continuano a funzionare.
+@win.pwexpire.name	Scadenza delle password disattivata
+@win.pwexpire.desc	Impedisce alle password degli account locali di scadere ogni 42 giorni.
+@win.errormode.name	Popup di errore grave disattivati
+@win.errormode.desc	Registra gli errori gravi di sistema invece di mostrare finestre bloccanti, così un'app in background che fallisce non può bloccare il gioco dietro un messaggio.
+@win.linked.name	Unità mappate nelle app amministrative
+@win.linked.desc	Rende le unità di rete che hai mappato visibili anche ai programmi eseguiti come amministratore.
+@sub.win.repair	Riparazione e manutenzione
+@win.sfc.name	Ripara i file di sistema di Windows
+@win.sfc.desc	Esegue DISM per riparare l'archivio componenti di Windows, poi Controllo file di sistema per sostituire i file di sistema danneggiati. Richiede da 10 a 30 minuti e DISM ha bisogno di internet. Usalo quando Windows dà problemi, non come manutenzione abituale.
+@win.repairsvc.name	Ripara servizi principali e driver di avvio
+@win.repairsvc.desc	Riporta al tipo di avvio normale qualsiasi servizio di archiviazione, file system, rete o servizio principale di Windows che è stato disattivato, così un tweak troppo aggressivo non può mai lasciare il PC impossibile da avviare. Vengono toccati solo i servizi disattivati del tutto.
+@win.safemode.name	Prossimo riavvio
+@win.safemode.desc	Scegli come si avvia Windows dopo il prossimo riavvio. La Modalità provvisoria carica solo i driver di base, utile per rimuovere un driver rotto. Ricordati di tornare a Normale.
+@win.safemode.opt.normal	Normale
+@win.safemode.opt.minimal	Modalità provvisoria
+@win.safemode.opt.network	Modalità provvisoria con rete
+@win.stability.name	Ripara servizi di schermo, input e rete
+@win.stability.desc	Rimette in automatico e avvia i servizi di schermo, NVIDIA, font, sensori, penna, tastiera virtuale, archivio credenziali e rete, riporta MPO e scheduling GPU ai valori del driver e riattiva gli adattatori di rete virtuali. Usalo se qualcosa ha smesso di funzionare dopo i tweak.
+@win.timesync.name	Sincronizza l'orologio
+@win.timesync.desc	Imposta Ora di Windows su pool.ntp.org e sincronizza subito, per un orologio preciso nei giochi, in TLS e nei codici a due fattori.
+@win.recovery.name	Riattiva il Ripristino di Windows
+@win.recovery.desc	Riattiva l'Ambiente di ripristino di Windows, che altri strumenti di tweak lasciano spesso rotto, così Ripristino all'avvio e Reimposta il PC continuano a funzionare.
+@win.perfcounters.name	Ricostruisci i contatori delle prestazioni
+@win.perfcounters.desc	Ricostruisce il database dei contatori delle prestazioni e risincronizza WMI, il che sistema Gestione attività e le app di monitoraggio che non mostrano dati di CPU o disco.
+@win.gpupdate.name	Applica i criteri ora
+@win.gpupdate.desc	Aggiorna i Criteri di gruppo, così i tweak basati sui criteri si applicano senza riavviare.
+@win.netngen.name	Precompila .NET ora
+@win.netngen.desc	Esegue una volta la precompilazione in coda di .NET Framework, così dopo le app .NET si avviano più in fretta. Richiede qualche minuto.
+@win.efi.name	Nascondi la lettera della partizione EFI
+@win.efi.desc	Rimuove la lettera di unità che alcuni strumenti danno alla partizione di avvio EFI nascosta, così sparisce da Esplora file.
+@win.setupacct.name	Rimuovi l'account di installazione
+@win.setupacct.desc	Elimina l'account residuo defaultuser0 che a volte l'installazione di Windows lascia indietro.
+@win.fwrestart.name	Riavvia nel firmware UEFI
+@win.fwrestart.desc	Riavvia il PC direttamente nelle impostazioni del firmware UEFI (setup del BIOS), senza dover premere il tasto giusto all'avvio. Salva prima il tuo lavoro. Funziona solo sui sistemi UEFI.
+@win.advstart.name	Riavvia nell'avvio avanzato
+@win.advstart.desc	Riavvia il PC nel menu di ripristino di Windows con Modalità provvisoria, Ripristino configurazione di sistema, Ripristino all'avvio e prompt dei comandi. Salva prima il tuo lavoro.
+@sub.win.features	Funzionalità di Windows
+@win.features.name	Funzionalità aziendali inutilizzate
+@win.features.desc	Rimuove SMB Direct (RDMA), Compressione differenziale remota, Cartelle di lavoro e i servizi WCF 4.5, e disattiva il client App-V e il plug and play delle smart card, che i PC di casa non usano mai.
+@win.taskmaint.name	Attività di manutenzione e diagnostica disattivate
+@win.taskmaint.desc	Disattiva le attività in background che eseguono la diagnostica di disco, memoria e integrità dei dati, WinSAT, i backup del registro in idle, le scansioni chkdsk proattive, la risoluzione dei problemi, la pulizia silenziosa del disco, la pre-generazione dei certificati e altre manutenzioni che puoi fare a mano.
+@win.ngen.name	Compilazione .NET in background disattivata
+@win.ngen.desc	Impedisce a .NET Framework di ricompilare gli assembly in background dopo gli aggiornamenti, cosa che può saturare la CPU per minuti.
+@win.defragtask.name	Ottimizzazione programmata delle unità disattivata
+@win.defragtask.desc	Disattiva l'attività settimanale Ottimizza unità. Sugli SSD ferma anche il passaggio TRIM settimanale, quindi se lo attivi esegui Ottimizza unità a mano ogni tanto.
+@win.servicingtasks.name	Attività di manutenzione del sistema disattivate
+@win.servicingtasks.desc	Disattiva le attività di pulizia dell'archivio componenti, verifica di WinRE e sincronizzazione dei dispositivi Workplace Join. I vecchi file degli aggiornamenti si accumulano finché non li pulisci tu.
+@win.maintenance.name	Manutenzione automatica disattivata
+@win.maintenance.desc	Ferma la finestra di manutenzione notturna che deframmenta, analizza e aggiorna in background e può risvegliare il PC.
+@win.wakemaint.name	Risvegli per la manutenzione disattivati
+@win.wakemaint.desc	Impedisce alla manutenzione automatica di riattivare il PC dalla sospensione per l'esecuzione notturna. La manutenzione viene comunque eseguita mentre il PC è acceso.
+@win.toasts.name	Notifiche delle app disattivate
+@win.toasts.desc	Disattiva tutte le notifiche popup e dei riquadri delle app, anche nella schermata di blocco. Non disturbare è più delicato se vuoi solo silenzio mentre giochi.
+@win.wmp.name	Rimuovi il vecchio Windows Media Player
+@win.wmp.desc	Rimuove il vecchio Windows Media Player e la funzionalità di riproduzione multimediale. La nuova app Lettore multimediale non viene toccata.
+@win.printing.name	Stampa disattivata
+@win.printing.desc	Per i PC che non stampano mai: toglie la stampa dai menu del tasto destro, nasconde la pagina Stampanti, blocca la stampa via web e rimuove le funzionalità di stampa, XPS e Stampa su PDF. Vedi anche il servizio Spooler di stampa.
+@win.printer.name	Gestione della stampante predefinita da parte di Windows disattivata
+@win.printer.desc	Mantiene la stampante predefinita che hai scelto invece di passare all'ultima stampante usata.
+@win.nosearch.name	Rimuovi Windows Search
+@win.nosearch.desc	Rimuove la funzionalità del motore di ricerca e disattiva SearchHost. La ricerca in Start, nelle Impostazioni e in Esplora file smette di funzionare; Open-Shell o Everything sono buoni sostituti.
+@win.legacy.name	Rimuovi le vecchie funzionalità di Windows
+@win.legacy.desc	Rimuove SMBv1, Telnet, TFTP, i servizi TCP/IP semplici, PowerShell 2.0, MSMQ, IIS, WAS e i componenti di attivazione WCF. I vecchi NAS che parlano solo SMBv1 smettono di funzionare.
+@win.remoteassist.name	Assistenza remota disattivata
+@win.remoteassist.desc	Disattiva gli inviti di Assistenza remota e chiude le sue regole del firewall. Assistenza rapida e Desktop remoto sono separati.
+@win.safemodemsi.name	Installer in Modalità provvisoria
+@win.safemodemsi.desc	Permette al servizio Windows Installer di funzionare in Modalità provvisoria, così da lì puoi disinstallare un driver o un'app rotti.
+@win.sudo.name	Sudo per Windows
+@win.sudo.desc	Attiva il comando sudo integrato in modalità inline, così un comando con privilegi elevati gira nella stessa finestra del terminale.
+@win.wpbt.name	Programmi iniettati dal firmware disattivati
+@win.wpbt.desc	Impedisce a Windows di eseguire i programmi che il firmware della scheda madre inserisce all'avvio (WPBT), il trucco che alcuni produttori usano per installare a forza le loro utility.
+@win.ink.name	Windows Ink Workspace disattivato
+@win.ink.desc	Disattiva Windows Ink Workspace tramite criterio. L'input con la penna e l'inchiostro nelle app continuano a funzionare.
+@sub.win.update	Windows Update
+@win.wuoff.name	Windows Update disattivato
+@win.wuoff.desc	Disattiva i servizi Windows Update, Update Orchestrator, Medic e Update Health, così non si aggiorna più niente. Non ricevi correzioni di sicurezza finché non lo riattivi.
+@win.healthtools.name	Rimuovi Update Health Tools
+@win.healthtools.desc	Disinstalla Microsoft Update Health Tools, Controllo integrità PC e l'Assistente installazione di Windows, che servono solo a spingere gli aggiornamenti delle funzionalità.
+@win.wumanual.name	Aggiornamenti manuali
+@win.wumanual.desc	Windows Update chiede prima di scaricare, non installa mai da solo, non riavvia mai mentre hai effettuato l'accesso e non tocca il canale degli altri prodotti Microsoft.
+@win.wudrivers.name	Driver da Windows Update disattivati
+@win.wudrivers.desc	Impedisce a Windows Update di sostituire i driver di GPU, chipset e altri che hai installato con le sue versioni più vecchie.
+@win.wuux.name	Richieste di aggiornamento disattivate
+@win.wuux.desc	Nasconde le notifiche di riavvio necessario, il banner "nuova versione di Windows", il collegamento allo Strumento di creazione supporti e blocca gli aggiornamenti del sistema distribuiti dallo Store.
+@win.wupause.name	Sospendi gli aggiornamenti
+@win.wupause.desc	Sospende gli aggiornamenti delle funzionalità e di qualità fino al 2033 e consente sospensioni fino a 10 anni nelle Impostazioni. Mentre sono sospesi non ricevi correzioni di sicurezza, quindi riprendili ogni tanto.
+@win.insider.name	Build Insider ed esperimenti disattivati
+@win.insider.desc	Blocca le build di anteprima di Windows Insider, il flighting delle configurazioni e gli esperimenti sulle funzionalità che Microsoft esegue sui PC normali, e nasconde la pagina Insider nelle Impostazioni.
+@win.appupdates.name	Aggiornamento automatico delle app disattivato
+@win.appupdates.desc	Impedisce a Microsoft Store e Windows Media Player di aggiornare le app da soli. Puoi comunque aggiornare dalla pagina Raccolta dello Store.
+@win.arso.name	Accesso automatico dopo gli aggiornamenti disattivato
+@win.arso.desc	Impedisce a Windows di usare le credenziali salvate per completare la configurazione dell'account dopo un riavvio per aggiornamento.
+@sub.win.feel	Mouse e scrittura
+@win.pointerspeed.name	Velocità del puntatore
+@win.pointerspeed.desc	Quanto si muove veloce il puntatore, la stessa impostazione di Mouse nelle Impostazioni di Windows. 10 è la posizione centrale con cui parte Windows.
+@win.doubleclick.name	Tempo del doppio clic
+@win.doubleclick.desc	La pausa più lunga tra due clic che conta ancora come doppio clic. Alzala se i doppi clic non vengono presi, abbassala se i clic singoli vengono uniti.
+@win.hovertime.name	Ritardo al passaggio del mouse
+@win.hovertime.desc	Per quanto il puntatore deve restare fermo su un elemento prima che Windows lo consideri un passaggio del mouse e mostri un suggerimento.
+@win.scrolllines.name	Righe per scatto della rotellina
+@win.scrolllines.desc	Di quante righe si muove una pagina a ogni scatto della rotellina del mouse.
+@win.scrollchars.name	Caratteri per scatto laterale
+@win.scrollchars.desc	Di quanto si sposta di lato una pagina quando inclini la rotellina del mouse.
+@win.keydelay.name	Ritardo di ripetizione dei tasti
+@win.keydelay.desc	Per quanto tieni premuto un tasto prima che inizi a ripetersi. 0 è l'attesa più breve, circa un quarto di secondo, e 3 è circa un secondo.
+@win.keyrate.name	Velocità di ripetizione dei tasti
+@win.keyrate.desc	Quanto in fretta si ripete un tasto tenuto premuto, da circa 2 volte al secondo a 0 a circa 30 volte al secondo a 31.
+@win.caretblink.name	Lampeggio del cursore di testo
+@win.caretblink.desc	Quanto in fretta lampeggia il cursore di testo. Scegli Mai per un cursore sempre fermo.
+@win.caretwidth.name	Larghezza del cursore di testo
+@win.caretwidth.desc	Quanto è spesso il cursore di testo, se la linea sottile è difficile da trovare.
+@win.menudelay.name	Ritardo dei sottomenu
+@win.menudelay.desc	Per quanto il puntatore resta su una voce di menu prima che si apra il suo sottomenu.
+@win.notiftime.name	Durata delle notifiche
+@win.notiftime.desc	Per quanto una notifica resta sullo schermo prima di scomparire.
+@win.dispac.name	Spegni schermo, con alimentatore
+@win.dispac.desc	Quanto resta inattivo il PC collegato alla corrente prima che lo schermo si spenga.
+@win.dispdc.name	Spegni schermo, a batteria
+@win.dispdc.desc	Quanto resta inattivo il PC a batteria prima che lo schermo si spenga.
+@win.sleepac.name	Sospensione, con alimentatore
+@win.sleepac.desc	Quanto resta inattivo il PC collegato alla corrente prima di andare in sospensione.
+@win.sleepdc.name	Sospensione, a batteria
+@win.sleepdc.desc	Quanto resta inattivo il PC a batteria prima di andare in sospensione.
+@win.saver.name	Soglia del risparmio energia
+@win.saver.desc	Il livello di batteria a cui il risparmio energia si attiva da solo.
+@win.lsa.name	Protezione dei dati di accesso
+@win.lsa.desc	Fa girare come processo protetto la parte di Windows che conserva password e token di accesso, così il malware fa più fatica a rubarli. Richiede Windows 11 22H2 o successivo. Vecchi componenti per smart card o password potrebbero non caricarsi più.
+@win.wufeature.name	Rinvio delle nuove versioni di Windows
+@win.wufeature.desc	Quanti giorni aspetta Windows prima di proporre una nuova versione annuale. Così altri trovano prima i problemi. Microsoft lo supporta su Pro, Education ed Enterprise.
+@win.wuquality.name	Rinvio degli aggiornamenti mensili
+@win.wuquality.desc	Quanti giorni aspetta Windows prima di proporre l'aggiornamento di sicurezza mensile. Tieni il rinvio breve, perché corregge falle note. Microsoft lo supporta su Pro, Education ed Enterprise.
+@win.activehours.name	Ore senza riavvii per aggiornamenti
+@win.activehours.desc	Imposta la parte della giornata in cui Windows Update non può riavviare il PC da solo. Windows permette al massimo 18 ore.
+@win.activehours.opt.day	Dalle 8:00 alle 2:00
+@win.activehours.opt.late	Dalle 12:00 alle 6:00
+@win.activehours.opt.night	Dalle 16:00 alle 10:00
+Home	Home
+AI	IA
+Advanced	Avanzato
+Caution	Attenzione
+Safe	Sicuro
+Restart	Riavvio
+Sign out	Disconnetti
+One-time	Una tantum
+Apply	Applica
+Apply anyway	Applica comunque
+Remove	Rimuovi
+Run	Esegui
+Cancel	Annulla
+Update	Aggiorna
+Updating…	Aggiornamento…
+Update available	Aggiornamento disponibile
+Update to {0}?	Aggiornare a {0}?
+Wait for the current change to finish	Aspetta che finisca la modifica in corso
+Please wait, changes are still being applied	Attendi, le modifiche sono ancora in corso
+Everything here is already applied	Qui è già tutto applicato
+{0}, so this tweak is not available	{0}, quindi questo tweak non è disponibile
+{0}. It may not help on this PC. Apply anyway?	{0}. Potrebbe non servire su questo PC. Applicare comunque?
+This is an advanced change. Everything Cley Tweaking Utility changes is saved, so you can switch it back later.	Questa è una modifica avanzata. Tutto ciò che Cley Tweaking Utility cambia viene salvato, quindi potrai ripristinarlo in seguito.
+These will be removed for every user:	Verranno rimossi per tutti gli utenti:
+Apps can be installed again from the Microsoft Store.	Le app si possono reinstallare dal Microsoft Store.
+{0} tweaks will be applied.	Verranno applicati {0} tweak.
+1 tweak will be applied.	Verrà applicato 1 tweak.
+{0} of them are advanced.	{0} sono avanzati.
+Every change is saved, so each one can be switched back on its own later.	Ogni modifica viene salvata, quindi potrai ripristinarle una per una in seguito.
+A restore point is created first.	Prima viene creato un punto di ripristino.
+Needs an NVIDIA GPU	Serve una GPU NVIDIA
+Needs an AMD GPU	Serve una GPU AMD
+Meant for desktops	Pensato per i desktop
+Meant for laptops	Pensato per i portatili
+Needs 12 GB of RAM	Servono 12 GB di RAM
+Needs 4 GB of RAM	Servono 4 GB di RAM
+The built-in tweak catalog could not be loaded.	Non è stato possibile caricare il catalogo dei tweak integrato.
+Reading your current settings	Lettura delle impostazioni attuali
+Ready	Pronto
+Welcome to Cley Tweaking Utility	Benvenuto in Cley Tweaking Utility
+Sign in with Discord to show your profile on Home	Accedi con Discord per mostrare il tuo profilo nella Home
+Loading your profile…	Caricamento del profilo…
+Finish signing in in your browser…	Completa l'accesso nel browser…
+Looking for the Discord app…	Ricerca dell'app Discord…
+Continue with Discord	Continua con Discord
+Continue without signing in	Continua senza accedere
+Network	Rete
+Safe {0} tweaks	Tweak sicuri: {0}
+Everything safe in {0} is already applied.	Tutto ciò che è sicuro in {0} è già applicato.
+{0} safe tweaks for this PC. Advanced ones are never included. Open the list to check each one before anything changes.	{0} tweak sicuri per questo PC. Quelli avanzati non sono mai inclusi. Apri l'elenco per controllarli uno per uno prima che cambi qualcosa.
+1 safe tweak for this PC. Advanced ones are never included. Open the list to check each one before anything changes.	1 tweak sicuro per questo PC. Quelli avanzati non sono mai inclusi. Apri l'elenco per controllarlo prima che cambi qualcosa.
+All set	Tutto fatto
+See {0} tweaks	Vedi {0} tweak
+Services	Servizi
+of {0} installed · preset: {1}	su {0} installati · preset: {1}
+Customize presets	Personalizza i preset
+CPU load	Carico CPU
+Per-core usage	Utilizzo per core
+{0} cores · {1} threads	{0} core · {1} thread
+Clock & power	Frequenza e alimentazione
+Current clock	Frequenza attuale
+Base clock	Frequenza base
+{0} MHz	{0} MHz
+Processes	Processi
+Threads	Thread
+Uptime	Tempo di attività
+GPU load	Carico GPU
+Video memory	Memoria video
+of {0} dedicated memory in use	di {0} di memoria dedicata in uso
+GPU engines	Motori GPU
+Compute	Calcolo
+Copy	Copia
+Video	Video
+Load per engine	Carico per motore
+Memory in use	Memoria in uso
+of {0}	di {0}
+Used now	In uso ora
+Free: {0}	Libera: {0}
+System	Sistema
+Handles	Handle
+Installed	Installata
+Disk activity	Attività del disco
+System drive	Unità di sistema
+{0} free of {1}	{0} liberi su {1}
+Space	Spazio
+Free	Libero
+Total	Totale
+Used	Usato
+Download	Download
+Upload	Upload
+Last 90 seconds	Ultimi 90 secondi
+Load while you play	Carico mentre giochi
+Windows default	Predefinito di Windows
+Game setup	Configurazione di gioco
+Timer resolution	Risoluzione del timer
+Game Mode	Modalità gioco
+On	Attivo
+Off	Disattivato
+Background recording	Registrazione in background
+Fullscreen optimizations	Ottimizzazioni schermo intero
+{0} tweaks	Tweak: {0}
+Applied in this category. Each one can be switched back on its own.	Applicati in questa categoria. Ognuno si può ripristinare singolarmente.
+This PC	Questo PC
+Windows build	Build di Windows
+Type	Tipo
+Laptop	Portatile
+Desktop	Desktop
+Memory	Memoria
+By section	Per sezione
+First {0} of {1} sections	Prime {0} sezioni su {1}
+{0} sections	{0} sezioni
+Virtual machine	Macchina virtuale
+Yes	Sì
+No	No
+Good night, {0}	Buonanotte, {0}
+Good morning, {0}	Buongiorno, {0}
+Good afternoon, {0}	Buon pomeriggio, {0}
+Good evening, {0}	Buonasera, {0}
+Never	Mai
+Just now	Proprio ora
+just now	proprio ora
+{0} min ago	{0} min fa
+{0} h ago	{0} h fa
+1 day ago	1 giorno fa
+{0} days ago	{0} giorni fa
+{0} d ago	{0} g fa
+{0}h {1}m	{0} h {1} min
+{0}d {1}h	{0} g {1} h
+{0}m	{0} min
+WELCOME BACK	BENTORNATO
+Windows build {0}	Build di Windows {0}
+{0} RAM	{0} di RAM
+Up {0}	Attivo da {0}
+Safe tweaks	Tweak sicuri
+1 tweak applied	1 tweak applicato
+{0} tweaks applied	{0} tweak applicati
+See safe tweaks	Vedi i tweak sicuri
+Processor	Processore
+Graphics	Grafica
+{0} GB of {1} GB	{0} GB di {1} GB
+Restore point	Punto di ripristino
+Last: {0}	Ultimo: {0}
+Create	Crea
+Cley Tweaking Utility restore point	Punto di ripristino di Cley Tweaking Utility
+Restore point created	Punto di ripristino creato
+Windows did not create a restore point. System Restore may be off for this drive.	Windows non ha creato un punto di ripristino. Ripristino configurazione di sistema potrebbe essere disattivato per questa unità.
+Auto	Auto
+A restore point is made before every change	Prima di ogni modifica viene creato un punto di ripristino
+Automatic restore points off	Punti di ripristino automatici disattivati
+Create a restore point automatically before every change	Crea automaticamente un punto di ripristino prima di ogni modifica
+Registry backup	Backup del registro
+Back up	Esegui backup
+Saved in {0}	Salvato in {0}
+Open the backup folder	Apri la cartella del backup
+Quick setup	Configurazione rapida
+Pick what to keep, then apply	Scegli cosa tenere, poi applica
+Start	Inizia
+Answer what you want, then check the list before anything changes.	Rispondi come preferisci, poi controlla l'elenco prima che cambi qualcosa.
+What is this PC for?	A cosa serve questo PC?
+Gaming adds the latency, priority and input tweaks. Everyday skips the Gaming category.	Gaming aggiunge i tweak di latenza, priorità e input. Uso quotidiano salta la categoria Gaming.
+Gaming	Gaming
+Everyday	Uso quotidiano
+Both	Entrambi
+Security & updates	Sicurezza e aggiornamenti
+Microsoft Defender	Microsoft Defender
+Disable can be switched back later. Remove is permanent. Turn off Tamper Protection in Windows Security first.	Disattiva si può annullare in seguito. Rimuovi è permanente. Prima disattiva la Protezione da manomissioni in Sicurezza di Windows.
+Keep	Mantieni
+Disable	Disattiva
+Windows Update	Windows Update
+Manual asks before downloading and keeps your own drivers. Off stops updates completely.	Manuale chiede prima di scaricare e mantiene i tuoi driver. Disattivato ferma del tutto gli aggiornamenti.
+Automatic	Automatico
+Manual	Manuale
+Security mitigations & virtualization	Mitigazioni di sicurezza e virtualizzazione
+VBS, memory integrity and exploit protection. Off gives a few FPS, but some anti-cheats will not start.	VBS, integrità della memoria e protezione dagli exploit. Disattivato dà qualche FPS in più, ma alcuni anti-cheat non partono.
+Spectre & Meltdown fixes	Correzioni Spectre e Meltdown
+Off helps CPU-bound games a little, mostly on older Intel CPUs, at the cost of security.	Disattivato aiuta un po' i giochi limitati dalla CPU, soprattutto sulle CPU Intel più vecchie, a scapito della sicurezza.
+Apps to remove	App da rimuovere
+Selected apps are removed. Untick anything you use.	Le app selezionate vengono rimosse. Togli la spunta a quelle che usi.
+Preinstalled bloat	App inutili preinstallate
+Microsoft Edge	Microsoft Edge
+OneDrive	OneDrive
+Teams	Teams
+Xbox apps	App Xbox
+Game Bar	Game Bar
+Microsoft Store	Microsoft Store
+Paint	Paint
+Photos	Foto
+Camera	Fotocamera
+Snipping Tool	Strumento di cattura
+Maps	Mappe
+Clock	Orologio
+Calculator	Calcolatrice
+Notepad	Blocco note
+Terminal	Terminale
+Accessibility tools	Strumenti di accessibilità
+Copilot & Windows AI	Copilot e IA di Windows
+Copilot, Recall, Click to Do, AI in Paint, Photos, Notepad and Edge.	Copilot, Recall, Click to Do, IA in Paint, Foto, Blocco note ed Edge.
+Hardware you do not use	Hardware che non usi
+Selected features are turned off. Wi-Fi, Bluetooth and printing are never touched unless you pick them here.	Le funzioni selezionate vengono disattivate. Wi-Fi, Bluetooth e stampa non vengono mai toccati se non li scegli qui.
+Printing	Stampa
+Bluetooth	Bluetooth
+Wi-Fi	Wi-Fi
+Look	Aspetto
+Only what you select here is changed. Nothing else in Look is touched.	Cambia solo quello che selezioni qui. Il resto di Aspetto non viene toccato.
+Classic right-click menu	Menu del tasto destro classico
+Dark mode	Modalità scura
+No widgets & news	Niente widget e notizie
+Clean taskbar	Barra delle applicazioni pulita
+Clean Start menu	Menu Start pulito
+File extensions & tidy menus	Estensioni dei file e menu ordinati
+Taskbar on the left	Barra delle applicazioni a sinistra
+Small taskbar	Barra delle applicazioni piccola
+No transparency	Niente trasparenza
+Open-Shell Start menu	Menu Start Open-Shell
+Hibernation & background recording	Ibernazione e registrazione in background
+Off turns off hibernation (frees disk space the size of your RAM) and Game DVR background recording.	Disattivato spegne l'ibernazione (libera spazio su disco pari alla RAM) e la registrazione in background di Game DVR.
+Performance	Prestazioni
+CPU & power tuning	Ottimizzazione CPU e alimentazione
+Maximum uses the Cley Tweaking Utility power plan with every core unparked. Lighter keeps Windows Balanced, best for laptops on battery.	Massimo usa il piano energetico di Cley Tweaking Utility con tutti i core attivi. Leggero mantiene Bilanciato di Windows, meglio per i portatili a batteria.
+Maximum	Massimo
+Lighter	Leggero
+Service preset	Preset dei servizi
+Light only stops telemetry. Balanced is the safe daily set. Extreme also stops sharing, sync and remote services you rarely need.	Leggero ferma solo la telemetria. Bilanciato è il set sicuro per tutti i giorni. Estremo ferma anche condivisione, sincronizzazione e servizi remoti che servono di rado.
+Balanced	Bilanciato
+Extreme	Estremo
+Background maintenance tasks	Attività di manutenzione in background
+Disable stops the nightly maintenance window and the diagnostic tasks.	Disattiva ferma la finestra di manutenzione notturna e le attività di diagnostica.
+Windows Search	Windows Search
+Disable removes the search engine, so Start search stops working. Use it with Open-Shell.	Disattiva rimuove il motore di ricerca, quindi la ricerca in Start smette di funzionare. Usalo con Open-Shell.
+MSI interrupt mode	Modalità interrupt MSI
+Message-signaled interrupts for GPU, network and NVMe. Lower latency on most hardware.	Interrupt message-signaled per GPU, rete e NVMe. Latenza più bassa sulla maggior parte dell'hardware.
+Privacy	Privacy
+Telemetry & data collection	Telemetria e raccolta dati
+Block turns off diagnostic data, error reports, ads and tracking and blocks the telemetry service.	Blocca disattiva dati di diagnostica, report degli errori, pubblicità e tracciamento e blocca il servizio di telemetria.
+Block	Blocca
+Privacy hardening	Rafforzamento della privacy
+Maximum also turns off every remaining privacy switch that has no side effects.	Massimo disattiva anche tutti gli altri interruttori della privacy senza effetti collaterali.
+Standard	Standard
+Install	Installa
+Visual C++ & DirectX runtimes	Runtime Visual C++ e DirectX
+Every redistributable older games and tools need, straight from Microsoft.	Tutti i redistribuibili che servono a giochi e strumenti più vecchi, direttamente da Microsoft.
+Skip	Salta
+Web browser	Browser web
+Downloaded from the official site with privacy settings and uBlock Origin. Pick one before removing Edge.	Scaricato dal sito ufficiale con impostazioni per la privacy e uBlock Origin. Scegline uno prima di rimuovere Edge.
+None	Nessuno
+Precompile .NET now	Precompila .NET ora
+Runs NGEN once, which can take up to 30 minutes. Windows otherwise does it on its own in the background.	Esegue NGEN una volta, il che può richiedere fino a 30 minuti. Altrimenti Windows lo fa da solo in background.
+Review	Controlla
+{0} changes. Open the list to see every one before it is applied.	{0} modifiche. Apri l'elenco per vederle tutte prima che vengano applicate.
+{0} changes	{0} modifiche
+Settings	Impostazioni
+Make Cley Tweaking Utility look and behave the way you like	Fai sì che Cley Tweaking Utility abbia l'aspetto e il comportamento che preferisci
+Appearance	Aspetto
+Language	Lingua
+English, Italiano or Русский	English, Italiano o Русский
+Theme	Tema
+Dark, light or follow Windows	Scuro, chiaro o come Windows
+Dark	Scuro
+Light	Chiaro
+Accent	Colore principale
+Every surface is tinted by this colour	Ogni superficie è tinta con questo colore
+Transparency	Trasparenza
+How much of the blurred desktop shows through	Quanto si vede del desktop sfocato dietro la finestra
+Animations	Animazioni
+Springy transitions and moving shapes	Transizioni elastiche e forme in movimento
+Safety	Sicurezza
+Restore point before changes	Punto di ripristino prima delle modifiche
+Windows restore point before each batch of changes	Punto di ripristino di Windows prima di ogni gruppo di modifiche
+Undo everything	Annulla tutto
+Switch back every tweak Cley Tweaking Utility applied, using the saved values	Ripristina tutti i tweak applicati da Cley Tweaking Utility usando i valori salvati
+Undo all	Annulla tutto
+Nothing to undo	Niente da annullare
+Undo everything?	Annullare tutto?
+{0} tweaks go back to the values they had before Cley Tweaking Utility changed them. Removed apps are not reinstalled.	{0} tweak tornano ai valori che avevano prima che Cley Tweaking Utility li cambiasse. Le app rimosse non vengono reinstallate.
+Account	Account
+Signed in with Discord	Accesso effettuato con Discord
+Finish signing in in the browser window that opened	Completa l'accesso nella finestra del browser che si è aperta
+Sign in to show your Discord profile on Home	Accedi per mostrare il tuo profilo Discord nella Home
+Not signed in	Accesso non effettuato
+Try again	Riprova
+Sign in	Accedi
+Updates	Aggiornamenti
+Checking the website…	Controllo del sito…
+You have the latest version ({0})	Hai l'ultima versione ({0})
+Version {0} is available	È disponibile la versione {0}
+Downloading version {0}…	Download della versione {0}…
+Installing version {0}…	Installazione della versione {0}…
+Could not check right now. Try again later	Impossibile controllare ora. Riprova più tardi
+Updates come from the official Cley Tweaking Utility releases	Gli aggiornamenti arrivano dalle release ufficiali di Cley Tweaking Utility
+App updates	Aggiornamenti dell'app
+Check now	Controlla ora
+About	Informazioni
+Version {0} · Windows, tuned your way	Versione {0} · Windows, regolato a modo tuo
+Made by	Creato da
+Finished with warnings	Completato con avvisi
+All done	Tutto fatto
+{0} applied	{0} applicati
+{0} applied · {1} with warnings	{0} applicati · {1} con avvisi
+{0} applied · restart to finish	{0} applicati · riavvia per completare
+{0} applied · {1} with warnings · restart to finish	{0} applicati · {1} con avvisi · riavvia per completare
+Restart now?	Riavviare ora?
+Save your work first. Cley Tweaking Utility finishes the changes that need a restart.	Salva prima il tuo lavoro. Cley Tweaking Utility completa le modifiche che richiedono un riavvio.
+AI preset	Preset IA
+AI agrees	L'IA è d'accordo
+AI pick	Scelta IA
+{0}/{1} removed	{0}/{1} rimossi
+Choose	Scegli
+Applied	Applicato
+Not applied	Non applicato
+Not set	Non impostato
+Pick what to remove	Scegli cosa rimuovere
+Runs once	Viene eseguito una volta
+Choose one, runs once	Scegline uno, viene eseguito una volta
+The AI made a custom version: {0}	L'IA ha creato una versione personalizzata: {0}
+The AI made a custom version: {0} and {1} more	L'IA ha creato una versione personalizzata: {0} e altre {1}
+Applied · AI preset	Applicato · preset IA
+Not applied · AI preset	Non applicato · preset IA
+AI:	IA:
+{0} · AI agrees	{0} · l'IA è d'accordo
+{0} tweaks · {1} applied	{0} tweak · {1} applicati
+1 AI pick here · Review	1 scelta IA qui · Controlla
+{0} AI picks here · Review	{0} scelte IA qui · Controlla
+Search all tweaks	Cerca in tutti i tweak
+{0} of {1} on	{0} di {1} attivi
+In other categories	In altre categorie
+{0} found	{0} trovati
+{0} found, showing 24	{0} trovati, ne mostro 24
+Nothing here matches "{0}"	Nessun risultato per "{0}"
+Customize the presets	Personalizza i preset
+Every service a preset changes is listed here. Untick one to keep it exactly as it is. Your choices count for every preset and for Quick setup too.	Qui c'è ogni servizio che un preset modifica. Togli la spunta per lasciarlo esattamente com'è. Le tue scelte valgono per tutti i preset e anche per la Configurazione rapida.
+{0} services change · {1} kept	{0} servizi cambiano · {1} mantenuti
+Change all	Cambia tutti
+Kept	Mantenuto
+Disabled	Disattivato
+{0} · not on this PC	{0} · non presente su questo PC
+Apply {0} again	Applica di nuovo {0}
+Use {0}	Usa {0}
+Applying again first restores the previous start types, then applies the preset with your changes.	Applicandolo di nuovo, prima vengono ripristinati i tipi di avvio precedenti, poi il preset viene applicato con le tue modifiche.
+AI pick: {0}	Scelta IA: {0}
+The AI agrees with your setting	L'IA è d'accordo con la tua impostazione
+Remove AI pick	Rimuovi la scelta IA
+What the AI changed	Cosa ha cambiato l'IA
+Show the original	Mostra l'originale
+Delete preset	Elimina il preset
+AI version: {0}	Versione IA: {0}
+Open	Apri
+Your previous values are saved, switch it off to restore them	I valori precedenti sono salvati, disattivalo per ripristinarli
+Switch it on to apply	Attivalo per applicarlo
+Recommended	Consigliato
+Restore previous	Ripristina precedente
+Removed	Rimosso
+Select apps	Seleziona le app
+Remove 1 group	Rimuovi 1 gruppo
+Remove {0} groups	Rimuovi {0} gruppi
+Install {0}	Installa {0}
+Run: {0}	Esegui: {0}
+Run now	Esegui ora
+What this changes	Cosa cambia
+Showing: {0}	Mostra: {0}
+… and {0} more	… e altri {0}
+Switching it off runs	Disattivandolo viene eseguito
+Set to {0}	Imposta su {0}
+Remove: {0}	Rimuovi: {0}
+Run once	Esegui una volta
+Run once: {0}	Esegui una volta: {0}
+{0} of {1} selected. Untick anything you want to skip.	{0} di {1} selezionati. Togli la spunta a quello che vuoi saltare.
+Select none	Deseleziona tutto
+Select all	Seleziona tutto
+Apply {0}	Applica {0}
+Nothing selected	Niente selezionato
+Connect your AI app	Collega la tua app di IA
+an AI app	un'app di IA
+The AI link could not start on this PC	Il collegamento con l'IA non si è avviato su questo PC
+Connected to {0}	Collegato a {0}
+Last used by {0} · {1}	Usato l'ultima volta da {0} · {1}
+Not connected yet	Non ancora collegato
+Works with any AI app that supports MCP. Pick yours to add Cley Tweaking Utility to it. The AI can read this PC and select tweaks, but it cannot apply anything.	Funziona con qualsiasi app di IA che supporta MCP. Scegli la tua per aggiungerci cley. L'IA può leggere questo PC e selezionare i tweak, ma non può applicare niente.
+Added	Aggiunto
+Add	Aggiungi
+Not found	Non trovato
+Copy	Copia
+This adds a "cley-app" entry to {0}'s MCP settings, so it can talk to cley.	Aggiunge una voce "cley-app" alle impostazioni MCP di {0}, così può parlare con cley.
+A backup of the settings file is kept next to it.	Accanto viene conservata una copia di backup del file delle impostazioni.
+{0} was not found on this PC.	{0} non è stato trovato su questo PC.
+The settings file is created anyway, ready for when you install it.	Il file delle impostazioni viene creato comunque, pronto per quando lo installerai.
+Add Cley Tweaking Utility to {0}?	Aggiungere Cley Tweaking Utility a {0}?
+Copy MCP config	Copia la configurazione MCP
+MCP config copied, paste it into your AI app	Configurazione MCP copiata, incollala nella tua app di IA
+Could not copy	Impossibile copiare
+Copy command	Copia il comando
+Command copied	Comando copiato
+Command copied. Paste it into a terminal	Comando copiato. Incollalo in un terminale
+This copy of Cley Tweaking Utility is not the installed one, so AI apps start this file:	Questa copia di Cley Tweaking Utility non è quella installata, quindi le app di IA avviano questo file:
+Install it so the link keeps working if the file moves.	Installala, così il collegamento continua a funzionare anche se il file viene spostato.
+AI apps start {0} --mcp, a small helper that only talks to this window.	Le app di IA avviano {0} --mcp, un piccolo aiutante che parla solo con questa finestra.
+Send the prompt	Invia il prompt
+Performance	Prestazioni
+Low latency	Bassa latenza
+Battery	Batteria
+Privacy tweaks	Tweak per la privacy
+Advanced tweaks	Tweak avanzati
+Copy prompt	Copia il prompt
+Prompt copied, paste it into your AI chat	Prompt copiato, incollalo nella chat con l'IA
+Paste it into the chat. The AI asks you a few questions first. Apps that show MCP prompts also list it as "Optimize my PC".	Incollalo nella chat. Prima l'IA ti fa qualche domanda. Le app che mostrano i prompt MCP lo elencano anche come "Optimize my PC".
+Already on	Già attivo
+Already set	Già impostato
+New	Nuovo
+Show it in its category	Mostralo nella sua categoria
+Remove this pick	Rimuovi questa scelta
+Based on {0}	Basato su {0}
+Based on {0} · {1}	Basato su {0} · {1}
+…and {0} more	…e altri {0}
+Show	Mostra
+Details	Dettagli
+Delete	Elimina
+Delete this AI preset?	Eliminare questo preset IA?
+{0} is removed from cley. You can ask the AI to make it again.	{0} viene rimosso da cley. Puoi chiedere all'IA di crearlo di nuovo.
+AI optimize	Ottimizzazione IA
+An AI assistant looks at this PC, asks you a few questions and picks tweaks. It only selects them: nothing changes until you press Apply here.	Un assistente IA esamina questo PC, ti fa qualche domanda e sceglie i tweak. Li seleziona soltanto: non cambia nulla finché non premi Applica qui.
+Jump to each pick	Vai a ogni scelta
+while the AI works	mentre l'IA lavora
+AI picks	Scelte dell'IA
+{0} to apply	{0} da applicare
+{0} to apply · {1} already set	{0} da applicare · {1} già impostati
+Nothing to apply	Niente da applicare
+Clear	Svuota
+Clear the AI picks?	Svuotare le scelte dell'IA?
+Every pick is removed from the list. Nothing on this PC changes. Presets are kept.	Tutte le scelte vengono tolte dall'elenco. Su questo PC non cambia nulla. I preset vengono mantenuti.
+No picks yet	Ancora nessuna scelta
+Connect an AI app and send it the prompt. Each tweak it picks shows up here and in its category with the AI colour, so you can check it before anything changes.	Collega un'app di IA e mandale il prompt. Ogni tweak che sceglie compare qui e nella sua categoria con il colore dell'IA, così puoi controllarlo prima che cambi qualcosa.
+AI presets	Preset IA
+Custom versions of tweaks, made for this PC	Versioni personalizzate dei tweak, fatte per questo PC
+Activity	Attività
+Restore what it was before	Ripristina com'era prima
+Switch off	Disattiva
+Use this AI preset	Usa questo preset IA
+Switch on	Attiva
+Remove {0}	Rimuovi {0}
+The AI picked: {0}.	L'IA ha scelto: {0}.
+Why: {0}	Perché: {0}
+What the AI changed:	Cosa ha cambiato l'IA:
+Your current settings are saved first, so you can switch it back later.	Le impostazioni attuali vengono salvate prima, così potrai ripristinarle in seguito.
+{0} is switched off first, so the two don't overlap.	Prima viene disattivato {0}, così i due non si sovrappongono.
+Apply preset	Applica il preset
+Apply the AI's picks?	Applicare le scelte dell'IA?
+{0} changes picked by the AI will be made:	Verranno fatte {0} modifiche scelte dall'IA:
+1 change picked by the AI will be made:	Verrà fatta 1 modifica scelta dall'IA:
+  •  {0}  ({1})	  •  {0}  ({1})
+  …and {0} more	  …e altre {0}
+{0} of them are advanced changes.	{0} sono modifiche avanzate.
+{0} of them need some care.	{0} richiedono un po' di attenzione.
+Everything selected is already set	Tutto ciò che è selezionato è già impostato
+Everything the AI picked was already set	Tutto ciò che l'IA ha scelto era già impostato
+Connected to {0}	Collegato a {0}
+The AI picked 1 tweak	L'IA ha scelto 1 tweak
+The AI picked {0} tweaks	L'IA ha scelto {0} tweak
+The AI made the preset {0}	L'IA ha creato il preset {0}
+The AI updated the preset {0}	L'IA ha aggiornato il preset {0}
+Cleared 1 AI pick	Rimossa 1 scelta dell'IA
+Cleared {0} AI picks	Rimosse {0} scelte dell'IA
+You applied 1 AI pick	Hai applicato 1 scelta dell'IA
+You applied {0} AI picks	Hai applicato {0} scelte dell'IA
+You applied the AI pick {0}	Hai applicato la scelta dell'IA {0}
+Deleted the preset {0}	Preset {0} eliminato
+Added Cley Tweaking Utility to {0}	Cley Tweaking Utility aggiunta a {0}
+Added to {0}.	Aggiunta a {0}.
+The AI removed 1 pick	L'IA ha rimosso 1 scelta
+The AI removed {0} picks	L'IA ha rimosso {0} scelte
+That is not an AI preset	Questo non è un preset IA
+Cley Tweaking Utility is busy, try again in a moment	Cley Tweaking Utility è occupata, riprova tra un momento
+This preset is applied. Switch it off first	Questo preset è applicato. Disattivalo prima
+Quit Claude Desktop from the tray and open it again	Chiudi Claude Desktop dall'area di notifica e riaprilo
+Start OpenCode again	Riavvia OpenCode
+Turn it on in Cursor Settings, MCP	Attivalo nelle Impostazioni di Cursor, MCP
+Start it from the MCP servers list in VS Code	Avvialo dall'elenco dei server MCP in VS Code
+Refresh the MCP list in Windsurf	Aggiorna l'elenco MCP in Windsurf
+Start LM Studio again	Riavvia LM Studio
+Start a new Gemini CLI session	Avvia una nuova sessione di Gemini CLI
+Start a new Codex session	Avvia una nuova sessione di Codex
+Nothing was written	Non è stato scritto niente
+Could not write {0}	Impossibile scrivere {0}
+{0}'s settings file has comments or could not be read, so it was left alone.	Il file delle impostazioni di {0} contiene commenti o non si può leggere, quindi non è stato toccato.
+Use Copy MCP config and paste it yourself:	Usa Copia la configurazione MCP e incollala tu:
+Optimize my Windows PC with cley. You can reach the app through its MCP tools (server "cley-app").	Ottimizza il mio PC Windows con cley. Puoi raggiungere l'app tramite i suoi strumenti MCP (server "cley-app").
+My goal: {0}.	Il mio obiettivo: {0}.
+maximum performance and the highest, steadiest FPS	le massime prestazioni e gli FPS più alti e stabili
+a balanced setup: faster and cleaner, but nothing I would miss	una configurazione bilanciata: più veloce e pulita, ma senza togliere niente che mi manchi
+the lowest input latency for competitive games	la latenza di input più bassa per i giochi competitivi
+a quiet, cool laptop that lasts long on battery	un portatile silenzioso e fresco che duri a lungo a batteria
+1. Call get_pc_info and list_categories to see my hardware and what is already applied.	1. Chiama get_pc_info e list_categories per vedere il mio hardware e cosa è già applicato.
+2. Before picking anything, ask me 4 to 6 short questions in one message and wait for my answers. For example: what I mainly use the PC for, which games or apps, whether I need Bluetooth, Wi-Fi, printing, Xbox / Game Pass, OneDrive or the Microsoft Store, whether it is a laptop I use on battery, and how much risk I accept.	2. Prima di scegliere qualcosa, fammi da 4 a 6 domande brevi in un solo messaggio e aspetta le mie risposte. Per esempio: per cosa uso principalmente il PC, quali giochi o app, se mi servono Bluetooth, Wi-Fi, stampa, Xbox / Game Pass, OneDrive o il Microsoft Store, se è un portatile che uso a batteria e quanto rischio accetto.
+Then go through the categories with list_tweaks (use get_tweak when you need details) and call select_tweaks with a short reason for every pick.	Poi scorri le categorie con list_tweaks (usa get_tweak quando ti servono dettagli) e chiama select_tweaks con un breve motivo per ogni scelta.
+Prefer recommended and safe tweaks.	Preferisci i tweak consigliati e sicuri.
+Skip anything that would break something I said I use.	Salta tutto ciò che romperebbe qualcosa che ho detto di usare.
+I accept advanced tweaks when they clearly help my goal.	Accetto i tweak avanzati quando aiutano chiaramente il mio obiettivo.
+Do not pick advanced tweaks unless I say yes to them.	Non scegliere tweak avanzati a meno che non dica di sì.
+4. Include privacy and telemetry tweaks that do not break my apps.	4. Includi i tweak di privacy e telemetria che non rompono le mie app.
+4. Leave privacy and telemetry settings alone unless they cost performance.	4. Lascia stare le impostazioni di privacy e telemetria, a meno che non costino prestazioni.
+5. If I have an NVIDIA GPU, call nvidia_get_settings and make a custom NVIDIA profile with create_custom_preset tuned to my answers (for example a frame rate cap a little under my refresh rate). You can also make custom presets of other tweaks by leaving out lines that conflict with what I need.	5. Se ho una GPU NVIDIA, chiama nvidia_get_settings e crea un profilo NVIDIA personalizzato con create_custom_preset adatto alle mie risposte (per esempio un limite di FPS un po' sotto la mia frequenza di aggiornamento). Puoi anche creare preset personalizzati di altri tweak lasciando fuori le righe che vanno contro quello che mi serve.
+6. You cannot apply anything yourself. When you are done, call open_ai_page, give me a short summary of what you picked and why, and tell me to review the picks there and press Apply.	6. Non puoi applicare niente da solo. Quando hai finito, chiama open_ai_page, fammi un breve riassunto di cosa hai scelto e perché, e dimmi di controllare le scelte lì e premere Applica.
+No update information, check again later	Nessuna informazione sull'aggiornamento, riprova più tardi
+The download failed. Check your connection and try again	Il download non è riuscito. Controlla la connessione e riprova
+The download did not match the website, nothing was installed	Il download non corrisponde al sito, non è stato installato niente
+Windows Security removed the update before it could run. This is a false alarm. Download the new version from your GitHub page instead	Sicurezza di Windows ha rimosso l'aggiornamento prima che partisse. È un falso allarme. Scarica la nuova versione da your GitHub page
+The update could not be saved, nothing was changed	Impossibile salvare l'aggiornamento, non è cambiato niente
+The update could not be opened, nothing was changed	Impossibile aprire l'aggiornamento, non è cambiato niente
+The saved update did not match the download, nothing was installed	L'aggiornamento salvato non corrisponde al download, non è stato installato niente
+The download is not a Windows Installer package, nothing was installed	Il download non è un pacchetto Windows Installer, non è stato installato niente
+Windows Installer could not be started, nothing was changed	Impossibile avviare Windows Installer, non è cambiato niente
+Windows Installer stopped with error {0}, nothing was changed	Windows Installer si è fermato con l'errore {0}, non è cambiato niente
+Cley Tweaking Utility downloads the new version, checks its fingerprint, installs it and opens again. Your tweaks and settings stay.	Cley Tweaking Utility scarica la nuova versione, ne controlla l'impronta, la installa e si riapre. I tuoi tweak e le impostazioni restano.
+NVIDIA profile: no NVIDIA driver found	Profilo NVIDIA: nessun driver NVIDIA trovato
+Virtual machine detected, MSI mode skipped	Macchina virtuale rilevata, modalità MSI saltata
+Less than 4 GB of RAM, memory compression kept	Meno di 4 GB di RAM, compressione della memoria mantenuta
+winget is missing. Install App Installer from the Microsoft Store, then try again	winget non c'è. Installa Programma di installazione app dal Microsoft Store, poi riprova
+winget could not install {0}	winget non è riuscito a installare {0}
+Could not create {0}	Impossibile creare {0}
+Saving {0}	Salvataggio: {0}
+{0} saved	{0}: salvato
+{0} could not be saved	{0}: impossibile salvare
+System settings	Impostazioni di sistema
+Software settings	Impostazioni dei programmi
+Your user settings	Le tue impostazioni utente
+Default user	Utente predefinito
+Finished	Completato
+Creating a restore point	Creazione del punto di ripristino
+Restore point skipped (System Restore is off or busy)	Punto di ripristino saltato (Ripristino configurazione di sistema è disattivato o occupato)
+{0}: skipped, this PC does not have that GPU	{0}: saltato, questo PC non ha quella GPU
+{0}: {1} change(s) could not be made	{0}: {1} modifiche non sono riuscite
+{0}: restored	{0}: ripristinato
+{0}: done	{0}: fatto
+Restarting Explorer	Riavvio di Esplora file
+Latency	Latenza
+{0} ms	{0} ms
+No reply	Nessuna risposta
+Router {0} · jitter {1} · {2}% loss	Router {0} · jitter {1} · {2}% persi
+Jitter {0} · {1}% loss	Jitter {0} · {1}% persi
+Pings your router and 1.1.1.1 once a second while this page is open	Invia un ping al router e a 1.1.1.1 una volta al secondo mentre questa pagina è aperta
+Wi-Fi {0} · channel {1}	Wi-Fi {0} · canale {1}
+Channel {0}	Canale {0}
+{0} Mbps · {1} dBm	{0} Mbps · {1} dBm
+Windows hides Wi-Fi details while location is off.	Windows nasconde i dettagli del Wi-Fi quando la posizione è disattivata.
+Reading the Wi-Fi link…	Lettura del collegamento Wi-Fi…
+Connection	Connessione
+Adapter	Adattatore
+Link speed	Velocità di collegamento
+Router	Router
+Packet loss	Pacchetti persi
+See 1 tweak	Vedi 1 tweak
+Speed limit	Limite di velocità
+Full speed	Piena velocità
+Held to {0}% · heat	Limitata al {0}% · calore
+Held to {0}% · power limit	Limitata al {0}% · limite di potenza
+Held to {0}% · on battery	Limitata al {0}% · a batteria
+GPU temperature	Temperatura GPU
+Reading the GPU sensors…	Lettura dei sensori della GPU…
+{0} W of {1} W	{0} W su {1} W
+Power {0}%	Potenza {0}%
+Fan {0}%	Ventola {0}%
+Slowed by heat	Rallentata dal calore
+At its power limit	Al limite di potenza
+The GPU starts slowing itself down at {0}	La GPU inizia a rallentare a {0}
+Each startup app	Ogni app all'avvio
+{0} of {1} start with Windows. Same switches as Task Manager, they take effect at the next sign-in.	{0} di {1} si avviano con Windows. Sono gli stessi interruttori di Gestione attività e valgono dal prossimo accesso.
+Nothing starts with Windows.	Nessuna app si avvia con Windows.
+all users	tutti gli utenti
+{0} min	{0} min
+{0} s	{0} s
+{0} px	{0} px
+1 day	1 giorno
+{0} days	{0} giorni
+1 line	1 riga
+{0} lines	{0} righe
+1 character	1 carattere
+{0} characters	{0} caratteri
+Always	Sempre
+One page	Una pagina
+No delay	Nessun ritardo
+Windows default: {0}	Predefinito di Windows: {0}
+Windows default · {0}	Predefinito di Windows · {0}
+Default {0}	Predefinito {0}
+Recommended {0}	Consigliato {0}
+Recommended: {0}	Consigliato: {0}
+Recommended · {0}	Consigliato · {0}
+AI pick · {0}	Scelta IA · {0}
+Set with Cley Tweaking Utility	Impostato con Cley Tweaking Utility
+Your own value	Valore scelto da te
+Not on this PC	Non su questo PC
+Now {0}	Ora {0}
+Now: {0}	Ora: {0}
+Before: {0}	Prima: {0}
+not set	non impostato
+empty	vuoto
+Restore the value from before	Ripristina il valore di prima
+Put back the value from before	Rimetti il valore di prima
+Windows does not have this setting on this PC	Windows non ha questa impostazione su questo PC
+This PC is already set this way, switch it off for the Windows default	Questo PC è già impostato così, disattivalo per tornare al predefinito di Windows
+All	Tutti
+Sliders	Cursori
+Needs a restart	Richiede un riavvio
+No tweaks in this filter	Nessun tweak in questo filtro
+Show all tweaks	Mostra tutti i tweak
+Find anything · Ctrl+K	Cerca qualsiasi cosa · Ctrl+K
+Find a tweak, a page or an action	Cerca un tweak, una pagina o un'azione
+↑ ↓ to move, Enter to open, Esc to close	↑ ↓ per spostarti, Invio per aprire, Esc per chiudere
+Try a shorter word or its English name	Prova una parola più breve o il nome inglese
+Page	Pagina
+Action	Azione
+Changes	Modifiche
+Every change Cley Tweaking Utility made, with the value from before	Ogni modifica fatta da Cley Tweaking Utility, con il valore di prima
+Nothing changed yet	Ancora nessuna modifica
+{0} change, newest first	{0} modifica, dalla più recente
+{0} changes, newest first	{0} modifiche, dalle più recenti
+When you apply a tweak it shows up here, and one click puts the old value back.	Quando applichi un tweak compare qui, e con un clic torna il valore di prima.
+Removed apps can be installed again from the Microsoft Store.	Le app rimosse si possono reinstallare dal Microsoft Store.
+{0} restored	{0} {0|ripristinato|ripristinati}
+It may not help on this PC. Apply anyway?	Su questo PC potrebbe non servire. Applicarlo comunque?
+Turn off display after	Spegni lo schermo dopo
+Energy saver turns on at	Il risparmio energia si attiva al
+Sleep after	Sospendi dopo
+Hibernate after	Iberna dopo
+{0}:  plugged in {1}, battery {2}	{0}:  da collegato {1}, a batteria {2}
+{0}:  plugged in {1}	{0}:  da collegato {1}
+{0}:  battery {1}	{0}:  a batteria {1}
+Adaptive brightness	Luminosità adattiva
+Allow hybrid sleep	Sospensione ibrida
+Allow wake timers	Timer di riattivazione
+Core parking: maximum cores	Parcheggio dei core, massimo attivi
+Core parking: minimum cores	Parcheggio dei core, minimo attivi
+Energy performance preference	Preferenza tra energia e prestazioni
+Hard disk turn off after	Spegni il disco rigido dopo
+Integrated graphics power policy	Criterio energetico della grafica integrata
+Latency sensitivity hint	Sensibilità alla latenza
+Lid close action	Chiusura del coperchio
+Maximum processor state	Stato massimo del processore
+Minimum processor state	Stato minimo del processore
+PCI Express link state power management	Risparmio energia del collegamento PCI Express
+Processor boost mode	Modalità boost del processore
+Processor boost policy	Criterio di boost del processore
+USB 3 link power management	Risparmio energia USB 3
+USB selective suspend	Sospensione selettiva USB
+Wireless adapter power saving	Risparmio energia Wi-Fi
+See {0} changes	Vedi {0} {0|modifica|modifiche}
